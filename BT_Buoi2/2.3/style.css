@@ -1,0 +1,229 @@
+/* --- CẤU HÌNH CHUNG --- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* --- PHÁO HOA --- */
+#fireworksCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Cho phép click xuyên qua */
+  z-index: 999;
+  display: none; /* Mặc định ẩn */
+}
+
+/* --- KHUNG CHÍNH --- */
+.container {
+  width: 600px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* --- BẢNG KẾT QUẢ --- */
+.lottery-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.lottery-table th,
+.lottery-table td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: center;
+}
+
+.lottery-table thead th {
+  background-color: #555;
+  color: white;
+  font-weight: bold;
+}
+
+.col-prize {
+  width: 25%;
+}
+.col-result {
+  width: 75%;
+}
+
+.red-text {
+  color: red;
+}
+.bold-text {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* --- KHUNG DÒ SỐ --- */
+.check-section {
+  margin-top: 20px;
+}
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input[type="number"] {
+  padding: 5px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+button {
+  padding: 5px 15px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid #999;
+  border-radius: 3px;
+  font-size: 14px;
+}
+button:hover {
+  background-color: #e0e0e0;
+}
+
+#resultMessage {
+  margin-top: 15px;
+  font-weight: bold;
+  color: blue;
+  font-size: 18px;
+  min-height: 27px; /* Giữ chỗ để không bị giật giao diện */
+}
+
+/* --- MODAL (CỬA SỔ TRÚNG THƯỞNG) --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Nền đen mờ */
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-overlay.show {
+  display: flex;
+}
+
+.modal {
+  background: #fff;
+  width: 450px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  position: relative;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Nút X đóng modal */
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 35px;
+  height: 35px;
+  background: #f1f1f1;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+.modal-close:hover {
+  background: #e0e0e0;
+  color: #000;
+}
+
+.modal-title {
+  color: #d32f2f;
+  margin-top: 0;
+  text-align: center;
+}
+.modal-sub {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.modal-note {
+  background: #fff3cd;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #856404;
+}
+
+/* Form trong modal */
+.form-row {
+  margin-bottom: 10px;
+}
+.form-row label {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+.form-row input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #2196f3;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.submit-btn:hover {
+  background: #1976d2;
+}
+.form-hint {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: bold;
+}

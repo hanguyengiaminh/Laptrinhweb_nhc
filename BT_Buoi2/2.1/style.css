@@ -1,0 +1,74 @@
+/* Định dạng chung */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background-color: #fff;
+}
+
+/* Tiêu đề màu xanh lá đậm */
+h1 {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Khung bao quanh (Container) */
+.container {
+  border: 1px solid #7cb3d8; /* Viền xanh nhạt giống khung mẫu */
+  display: inline-block;
+  padding: 30px 50px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  min-width: 500px;
+}
+
+/* Định dạng nút chọn file */
+input[type="file"] {
+  margin: 20px 0;
+  padding: 5px;
+  border: 1px solid #ccc;
+  background-color: #f0f0f0;
+  border-radius: 3px;
+}
+
+/* Định dạng bảng (Table) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+table,
+th,
+td {
+  border: 1px solid #999;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  text-align: left;
+}
+
+/* Tiêu đề bảng in đậm */
+th {
+  font-weight: bold;
+}
+
+/* Nút Xuất dữ liệu màu xanh lá */
+.btn-export {
+  background-color: green;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.btn-export:hover {
+  background-color: #006400;
+}

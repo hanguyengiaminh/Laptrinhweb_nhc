@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery - Home</title>
+    <link rel="icon" type="image/png" href="image/bakery-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Bakery</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="icons">
+        <i class="fas fa-search" title="Search"></i>
+        <i class="fas fa-shopping-cart" title="Cart"></i>
+        <i class="fas fa-user" title="Account"></i>
+      </div>
+    </header>
+
+    <section class="slider-container">
+      <button
+        class="nav-btn prev-btn"
+        type="button"
+        aria-label="Previous"
+        onclick="prevSlide()"
+      >
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <div class="slide-content">
+        <div class="text-content">
+          <p class="sub-title">Order Cakes Online</p>
+          <h1 class="main-title">Upto 80% Off</h1>
+          <a class="buy-btn" href="shop.html">Buy Now</a>
+        </div>
+
+        <div class="image-content">
+          <img
+            id="slide-img"
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+            alt="Cake"
+          />
+        </div>
+      </div>
+
+      <button
+        class="nav-btn next-btn"
+        type="button"
+        aria-label="Next"
+        onclick="nextSlide()"
+      >
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>© 2026 Bakery. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <div class="logo">
+      <img src="lottery-icon.svg" alt="Icon Xổ Số" width="40" height="40" />
+    </div>
+    <title>Kết Quả Xổ Số Kiến Thiết</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div class="modal-overlay" id="winnerModal">
+      <div class="modal">
+        <button class="modal-close" id="closeModal">×</button>
+
+        <h3 id="winnerTitle" class="modal-title">
+          🎉 CHÚC MỪNG BẠN ĐÃ TRÚNG GIẢI!
+        </h3>
+
+        <p class="modal-sub">
+          Hãy liên hệ <b>Công Ty Hop Y Tuong</b><br />
+          SĐT: <b style="color: #d32f2f">0345437442</b><br />
+          để được hướng dẫn nhận thưởng.
+        </p>
+      </div>
+    </div>
+
+    <!-- <div class="modal-note">
+          <b>Vui lòng điền thông tin xác nhận:</b>
+        </div>
+
+        <form id="winnerForm" class="winner-form">
+          <div class="form-row">
+            <label>Họ và tên</label>
+            <input
+              type="text"
+              id="fullName"
+              placeholder="Nhập họ tên"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <label>Ngày sinh</label>
+            <input type="date" id="dob" required />
+          </div>
+          <div class="form-row">
+            <label>Địa chỉ</label>
+            <input
+              type="text"
+              id="address"
+              placeholder="Nhập địa chỉ"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <label>Số điện thoại</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="VD: 09xxxxxxxx"
+              required
+            />
+          </div>
+
+          <button class="submit-btn" type="submit">Gửi thông tin</button>
+          <p class="form-hint" id="formHint"></p>
+        </form>
+      </div>
+    </div> -->
+
+    <div class="container">
+      <h2 class="title">Kết quả Xổ số Hồ Chí Minh Thứ Hai 02-02-2026</h2>
+
+      <table class="lottery-table">
+        <thead>
+          <tr>
+            <th class="col-prize">Giải</th>
+            <th class="col-result">Kết quả</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Đặc biệt</td>
+            <td class="red-text bold-text">359722</td>
+          </tr>
+          <tr>
+            <td>Giải nhất</td>
+            <td>48670</td>
+          </tr>
+          <tr>
+            <td>Giải nhì</td>
+            <td>79155</td>
+          </tr>
+          <tr>
+            <td>Giải ba</td>
+            <td>03225 - 49331</td>
+          </tr>
+          <tr>
+            <td>Giải tư</td>
+            <td>
+              67816 - 92462 - 21942 - 36097<br />
+              01206 - 90230 - 22598
+            </td>
+          </tr>
+          <tr>
+            <td>Giải năm</td>
+            <td>7213</td>
+          </tr>
+          <tr>
+            <td>Giải sáu</td>
+            <td>2020 - 0194 - 8175</td>
+          </tr>
+          <tr>
+            <td>Giải bảy</td>
+            <td>435</td>
+          </tr>
+          <tr>
+            <td>Giải tám</td>
+            <td class="red-text bold-text">81</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="check-section">
+        <h3>Nhập số vé của bạn để dò</h3>
+        <div class="input-group">
+          <input
+            type="number"
+            id="ticketNumber"
+            placeholder="Nhập 6 số của vé"
+          />
+          <button onclick="checkPrize()">Dò số</button>
+        </div>
+        <p id="resultMessage"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery - Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Bakery</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="icons">
+        <i class="fas fa-search" title="Search"></i>
+        <i class="fas fa-shopping-cart" title="Cart"></i>
+        <i class="fas fa-user" title="Account"></i>
+      </div>
+    </header>
+
+    <main class="page">
+      <h2 class="page-title">The Bakery</h2>
+
+      <section class="box">
+        <div class="box-head">
+          <h3>Categories</h3>
+          <button
+            class="linklike"
+            type="button"
+            data-category="all"
+            id="viewAll"
+          >
+            View all
+          </button>
+        </div>
+
+        <div class="h-scroll" id="categoryList">
+          <button class="card-mini is-active" type="button" data-category="all">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2kbArTGzcyalfvJObbmtv1QNBKcNQ9uEe5A&s"
+              alt="All"
+            />
+            <span>All</span>
+          </button>
+          <button class="card-mini" type="button" data-category="cupcake">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg3nrbzSMRnW8QZDvgwY3yx0B732jlWb5jHA&s"
+              alt="Cupcake"
+            />
+            <span>Cupcake</span>
+          </button>
+          <button class="card-mini" type="button" data-category="donut">
+            <img
+              src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=500&q=80"
+              alt="Donut"
+            />
+            <span>Donut</span>
+          </button>
+          <button class="card-mini" type="button" data-category="birthday">
+            <img
+              src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=500&q=80"
+              alt="Birthday"
+            />
+            <span>Birthday</span>
+          </button>
+          <button class="card-mini" type="button" data-category="chocolate">
+            <img
+              src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=500&q=80"
+              alt="Chocolate"
+            />
+            <span>Chocolate</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="box">
+        <div class="box-head">
+          <h3>Products</h3>
+          <span class="muted" id="resultHint">Showing: All</span>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <article class="product-card" data-category="chocolate">
+            <img
+              src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=900&q=80"
+              alt="Chocolate Cake"
+            />
+            <div class="product-info">
+              <h4>Chocolate Cake</h4>
+              <p class="price">$12</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="birthday">
+            <img
+              src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=80"
+              alt="Strawberry Cake"
+            />
+            <div class="product-info">
+              <h4>Strawberry Cake</h4>
+              <p class="price">$15</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cupcake">
+            <img
+              src="https://hips.hearstapps.com/delish/assets/18/07/1518475314-vanilla-cupcake-horizontal-.jpg?crop=1.00xw:0.844xh;0,0.0216xh"
+              alt="Vanilla Cupcake"
+            />
+            <div class="product-info">
+              <h4>Vanilla Cupcake</h4>
+              <p class="price">$6</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="donut">
+            <img
+              src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80"
+              alt="Chocolate Donut"
+            />
+            <div class="product-info">
+              <h4>Chocolate Donut</h4>
+              <p class="price">$5</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cupcake">
+            <img
+              src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80"
+              alt="Berry Cupcake"
+            />
+            <div class="product-info">
+              <h4>Berry Cupcake</h4>
+              <p class="price">$7</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="chocolate">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80"
+              alt="Classic Chocolate"
+            />
+            <div class="product-info">
+              <h4>Classic Chocolate</h4>
+              <p class="price">$11</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty" id="emptyState" hidden>
+          Không có sản phẩm trong danh mục này.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>© 2026 Bakery. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
