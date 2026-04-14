@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="card">
+    <div class="card-header">CHÀO MỪNG ĐẾN THƯ VIỆN</div>
+    <div class="card-body">
+
+        <h2 style="margin-top:0">📚 Hệ Thống Đăng Ký Chuyên Ngành — Khoa CNTT</h2>
+        <p>Chào mừng bạn đến với <strong>Thư Viện Sinh Viên</strong> — nơi lưu trữ và quản lý thông tin đăng ký chuyên ngành. Hãy chọn chức năng bên dưới:</p>
+
+        <div class="sign-menu">
+            <a class="sign-item" asp-controller="Student" asp-action="Index">
+                <span class="sign-text">📝 Đăng ký chuyên ngành</span>
+                <span class="sign-arrow right"></span>
+            </a>
+
+            <a class="sign-item" asp-controller="Student" asp-action="Stats">
+                <span class="sign-text">📊 Sinh viên đã đăng ký</span>
+                <span class="sign-arrow right"></span>
+            </a>
+
+            <a class="sign-item" asp-controller="Home" asp-action="NhanhGon">
+                <span class="sign-text">⚡ Nhanh gọn</span>
+                <span class="sign-arrow up"></span>
+            </a>
+
+            <a class="sign-item" asp-controller="Home" asp-action="ThongKe">
+                <span class="sign-text">📈 Thống kê</span>
+                <span class="sign-arrow up"></span>
+            </a>
+
+            <a class="sign-item" asp-controller="Home" asp-action="MoRong">
+                <span class="sign-text">🔗 Dễ mở rộng</span>
+                <span class="sign-arrow up"></span>
+            </a>
+        </div>
+
+    </div>
+</div>

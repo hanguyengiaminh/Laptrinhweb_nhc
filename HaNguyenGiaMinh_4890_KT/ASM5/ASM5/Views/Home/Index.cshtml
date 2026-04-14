@@ -1,0 +1,40 @@
+﻿@model IEnumerable<ASM5.Models.AllCarItemViewModel>
+
+@{
+    ViewData["Title"] = "Danh sách tất cả xe";
+}
+
+<h1>Danh sách tất cả xe</h1>
+
+<p>
+    <a asp-controller="Cars" asp-action="Create">Thêm mới</a>
+</p>
+
+<table class="table align-middle">
+    <thead>
+        <tr>
+            <th>Mã xe</th>
+            <th>Tên xe</th>
+            <th>Tên hãng xe</th>
+            <th>Hình ảnh</th>
+            <th>Giá</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Model</td>
+            <td>@item.BranchName</td>
+            <td>
+                @if (!string.IsNullOrWhiteSpace(item.ImageUrl))
+                {
+                    <img src="@item.ImageUrl" alt="@item.Model" style="width: 85px; height: 85px; object-fit: cover; border-radius: 6px;" />
+                }
+            </td>
+            <td>@item.Price.ToString("F2")</td>
+        </tr>
+}
+    </tbody>
+</table>

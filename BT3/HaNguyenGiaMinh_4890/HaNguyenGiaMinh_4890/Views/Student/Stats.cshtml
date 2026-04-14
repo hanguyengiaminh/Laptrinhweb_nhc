@@ -1,0 +1,38 @@
+﻿@using HaNguyenGiaMinh_4890.Models
+
+@{
+    ViewData["Title"] = "Sinh viên đã đăng ký";
+    var thongKe = ViewBag.ThongKe as List<ThongKeCN>;
+}
+
+<div class="card">
+    <div class="card-header">SINH VIÊN ĐÃ ĐĂNG KÝ CHUYÊN NGÀNH</div>
+    <div class="card-body">
+        <h3>Số lượng SV đã đăng ký theo chuyên ngành</h3>
+
+        @if (thongKe == null)
+        {
+            <p>Chưa có dữ liệu.</p>
+        }
+        else
+        {
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Chuyên ngành</th>
+                        <th>Số lượng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in thongKe)
+                    {
+                        <tr>
+                            <td>@item.ChuyenNganh</td>
+                            <td><b>@item.SoLuong</b></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</div>

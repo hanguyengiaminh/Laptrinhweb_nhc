@@ -1,0 +1,20 @@
+﻿@model int
+@{
+    ViewData["Title"] = "Gửi phản ánh thành công";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="vn-card lib-success-card lib-animate">
+    <div class="lib-success-card__icon">✅</div>
+    <h2 class="lib-success-card__title">Cảm ơn bạn!</h2>
+    <div class="vn-help mb-4" style="font-size:0.95rem;">
+        Phản ánh của bạn đã được tiếp nhận thành công.<br/>
+        Để xem kết quả chi tiết, vui lòng click vào bên dưới.
+    </div>
+    <a class="vn-linkbtn primary w-100 text-center" href="/phananh/chitiet/@Model" style="justify-content:center;">
+        <i class="fas fa-eye me-2"></i> Xem chi tiết phản ánh
+    </a>
+    <a class="vn-linkbtn w-100 text-center mt-2" href="/phananh" style="justify-content:center;">
+        <i class="fas fa-plus me-2"></i> Gửi phản ánh mới
+    </a>
+</div>

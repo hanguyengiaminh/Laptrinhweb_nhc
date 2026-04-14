@@ -1,0 +1,21 @@
+@page
+@model AccessDeniedModel
+@{
+    ViewData["Title"] = "Từ chối truy cập";
+}
+
+<section class="auth-shell">
+    <article class="content-card auth-card">
+        <span class="eyebrow">Phân quyền</span>
+        <h1 class="hero-title auth-title">Bạn không có quyền truy cập</h1>
+        <p class="hero-text auth-text">
+            Chức năng này chỉ dành cho tài khoản có vai trò phù hợp. Nếu bạn cần tải tệp lên SQL Server hoặc xuất báo cáo,
+            hãy đăng nhập bằng tài khoản quản trị viên.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3">
+            <a asp-area="" asp-controller="FileManager" asp-action="Index" class="btn btn-brand">Quay lại quản lý tệp</a>
+            <a asp-area="" asp-controller="Home" asp-action="Index" class="btn btn-soft">Về trang chủ</a>
+        </div>
+    </article>
+</section>

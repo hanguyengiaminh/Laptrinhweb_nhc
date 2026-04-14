@@ -1,0 +1,258 @@
+@model HaNguyenGiaMinh_4890_13.Models.FileManagerViewModel
+@{
+    ViewData["Title"] = "Quản lý tệp";
+}
+
+<section class="page-heading mb-4">
+    <span class="eyebrow">ASP.NET Core MVC</span>
+    <h1 class="hero-title mb-2">Quản lý tệp Excel, PDF và DOCX</h1>
+    <p class="hero-text mb-0">
+        Trang này cho phép làm việc với tệp sau khi đăng nhập. Với tệp PDF đã lưu trong SQL Server, hệ thống có thể mở trực tiếp, tạo TXT, DOCX và ảnh SVG minh họa từ chính nội dung PDF.
+    </p>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div>
+                <h2 class="section-title mb-1">Thông tin phiên đăng nhập</h2>
+                <p class="section-text mb-0">
+                    Tài khoản hiện tại: <strong>@Model.CurrentUserName</strong>
+                </p>
+            </div>
+            <div class="summary-badge">
+                @if (Model.IsAdmin)
+                {
+                    <text>Vai trò: <strong>Admin</strong></text>
+                }
+                else
+                {
+                    <text>Vai trò: <strong>Người dùng</strong></text>
+                }
+            </div>
+        </div>
+    </article>
+</section>
+
+@if (TempData["SuccessMessage"] is string successMessage)
+{
+    <div class="alert alert-success shadow-sm border-0">@successMessage</div>
+}
+
+@if (TempData["ErrorMessage"] is string errorMessage)
+{
+    <div class="alert alert-danger shadow-sm border-0">@errorMessage</div>
+}
+
+@if (Model.IsAdmin)
+{
+    <section class="row g-4 mb-4">
+        <div class="col-lg-5">
+            <article class="content-card h-100">
+                <h2 class="section-title">Tải tệp lên</h2>
+                <p class="section-text">
+                    Hỗ trợ <code>.xlsx</code>, <code>.xls</code>, <code>.pdf</code>, <code>.docx</code>. Mỗi tệp tối đa 10 MB.
+                </p>
+                <form asp-action="Upload" method="post" enctype="multipart/form-data" class="d-grid gap-3">
+                    <input type="file" name="uploadFile" class="form-control form-control-lg" accept=".xlsx,.xls,.pdf,.docx" />
+                    <button type="submit" class="btn btn-brand">Tải lên và lưu vào SQL Server</button>
+                </form>
+                <div class="upload-note mt-3">
+                    <strong>Nơi lưu dữ liệu:</strong>
+                    <code>@Model.StorageDescription</code>
+                </div>
+            </article>
+        </div>
+        <div class="col-lg-7">
+            <article class="content-card h-100">
+                <h2 class="section-title">Xuất tệp mẫu</h2>
+                <p class="section-text">
+                    Các nút bên dưới sẽ tạo tệp từ dữ liệu đang có trong SQL Server và tải về trực tiếp trên trình duyệt.
+                </p>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <a class="export-card export-excel" asp-action="ExportExcel">
+                            <span class="export-label">Excel</span>
+                            <strong>bao-cao-du-lieu.xlsx</strong>
+                            <small>Bảng tồn kho và dòng tổng hợp.</small>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a class="export-card export-pdf" asp-action="ExportPdf">
+                            <span class="export-label">PDF</span>
+                            <strong>bao-cao-du-lieu.pdf</strong>
+                            <small>Báo cáo A4 với bảng dữ liệu minh họa.</small>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a class="export-card export-docx" asp-action="ExportWord">
+                            <span class="export-label">DOCX</span>
+                            <strong>tong-hop-du-lieu.docx</strong>
+                            <small>Tổng hợp chức năng và dữ liệu.</small>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+}
+else
+{
+    <section class="mb-4">
+        <article class="content-card">
+            <h2 class="section-title">Quyền truy cập hiện tại</h2>
+            <p class="section-text mb-0">
+                Tài khoản của bạn đang ở vai trò người dùng thông thường. Bạn có thể xem dữ liệu, xem PDF, tải tệp gốc xuống
+                và tải các bản chuyển đổi từ PDF. Chỉ quản trị viên mới có quyền tải tệp mới lên SQL Server và xuất báo cáo tổng hợp.
+            </p>
+        </article>
+    </section>
+}
+
+<section class="row g-4 mb-4">
+    <div class="col-12">
+        <article class="content-card">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+                <div>
+                    <h2 class="section-title mb-1">Dữ liệu minh họa</h2>
+                    <p class="section-text mb-0">Bộ dữ liệu được đọc trực tiếp từ bảng <code>InventoryProducts</code>.</p>
+                </div>
+                <div class="summary-badge">
+                    Tổng giá trị tồn kho: <strong>@Model.TotalInventoryValue.ToString("N0") VNĐ</strong>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-modern align-middle">
+                    <thead>
+                        <tr>
+                            <th>Mã SP</th>
+                            <th>Tên sản phẩm</th>
+                            <th>Danh mục</th>
+                            <th class="text-center">Tồn kho</th>
+                            <th class="text-end">Đơn giá</th>
+                            <th class="text-end">Giá trị tồn</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.DemoProducts)
+                        {
+                            <tr>
+                                <td><strong>@item.Code</strong></td>
+                                <td>@item.Name</td>
+                                <td>@item.Category</td>
+                                <td class="text-center">@item.QuantityInStock</td>
+                                <td class="text-end">@item.UnitPrice.ToString("N0")</td>
+                                <td class="text-end">@item.InventoryValue.ToString("N0")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+            <div>
+                <h2 class="section-title mb-1">Tệp đã tải lên</h2>
+                <p class="section-text mb-0">
+                    Danh sách này đọc từ bảng <code>UploadedDocuments</code> trong SQL Server. Với PDF, bạn có thể xem trực tiếp và tải thêm bản chuyển đổi.
+                </p>
+            </div>
+            <span class="summary-badge">@Model.UploadedFiles.Count tệp</span>
+        </div>
+
+        @if (!Model.HasUploadedFiles)
+        {
+            <div class="empty-state">
+                Chưa có tệp nào được tải lên. Hãy chọn một tệp ở khung bên trên để thử nghiệm.
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table table-modern align-middle">
+                    <thead>
+                        <tr>
+                            <th>Tên tệp</th>
+                            <th>Loại</th>
+                            <th>Dung lượng</th>
+                            <th>Người tải lên</th>
+                            <th>Thời gian</th>
+                            <th class="text-end">Tác vụ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var file in Model.UploadedFiles)
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@file.OriginalFileName</strong>
+                                    <div class="file-extension">@file.Extension</div>
+                                </td>
+                                <td>@file.FileTypeLabel</td>
+                                <td>@file.FileSizeText</td>
+                                <td>@file.UploadedByDisplayName</td>
+                                <td>@file.UploadedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td class="text-end">
+                                    <div class="action-group justify-content-end">
+                                        @if (file.IsPdf)
+                                        {
+                                            <a class="btn btn-sm btn-soft" asp-action="Preview" asp-route-id="@file.Id" target="_blank" rel="noopener">Xem PDF</a>
+                                        }
+                                        <a class="btn btn-sm btn-soft" asp-action="Download" asp-route-id="@file.Id">Tải gốc</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </article>
+</section>
+
+@if (Model.HasPdfPreviewCards)
+{
+    <section>
+        <article class="content-card">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+                <div>
+                    <h2 class="section-title mb-1">Minh họa lấy từ PDF</h2>
+                    <p class="section-text mb-0">
+                        Các thẻ dưới đây được dựng từ chính nội dung của file PDF đang lưu trong SQL Server. Bạn cũng có thể tải lại nội dung đó dưới dạng <code>TXT</code>, <code>DOCX</code> hoặc <code>SVG</code>.
+                    </p>
+                </div>
+                <span class="summary-badge">@Model.PdfPreviewCards.Count PDF</span>
+            </div>
+
+            <div class="pdf-preview-grid">
+                @foreach (var pdf in Model.PdfPreviewCards)
+                {
+                    <article class="pdf-preview-card">
+                        <img class="pdf-preview-illustration" src="@pdf.IllustrationDataUrl" alt="Minh họa lấy từ @pdf.OriginalFileName" />
+                        <div class="pdf-preview-body">
+                            <div class="pdf-preview-meta">
+                                <span>@pdf.UploadedAt.ToString("dd/MM/yyyy HH:mm")</span>
+                                <span>@pdf.UploadedByDisplayName</span>
+                                <span>@pdf.PageCount trang</span>
+                            </div>
+                            <h3 class="pdf-preview-title">@pdf.Title</h3>
+                            <p class="section-text mb-3">@pdf.Summary</p>
+                            <div class="action-group">
+                                <a class="btn btn-sm btn-soft" asp-action="Preview" asp-route-id="@pdf.Id" target="_blank" rel="noopener">Xem PDF</a>
+                                <a class="btn btn-sm btn-soft" asp-action="DownloadText" asp-route-id="@pdf.Id">TXT</a>
+                                <a class="btn btn-sm btn-soft" asp-action="DownloadDocx" asp-route-id="@pdf.Id">DOCX</a>
+                                <a class="btn btn-sm btn-soft" asp-action="DownloadIllustration" asp-route-id="@pdf.Id">SVG</a>
+                                <a class="btn btn-sm btn-soft" asp-action="Download" asp-route-id="@pdf.Id">Tải gốc</a>
+                            </div>
+                        </div>
+                    </article>
+                }
+            </div>
+        </article>
+    </section>
+}

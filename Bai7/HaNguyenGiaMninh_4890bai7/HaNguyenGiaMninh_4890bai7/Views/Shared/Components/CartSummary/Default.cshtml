@@ -1,0 +1,14 @@
+@model CartSummaryViewModel
+
+<a class="cart-pill" asp-controller="Cart" asp-action="Index" title="Xem giỏ hàng">
+    <img src="~/images/redstore/cart.png" alt="Giỏ hàng" />
+    <span class="cart-pill-label">Giỏ hàng</span>
+    @if (Model.TotalQuantity > 0)
+    {
+        <span class="cart-badge">@Model.TotalQuantity</span>
+    }
+    else
+    {
+        <span class="cart-muted">0</span>
+    }
+</a>

@@ -1,0 +1,87 @@
+﻿@model ASM5.Models.CarCreateViewModel
+
+@{
+    ViewData["Title"] = "Thêm mới";
+}
+
+<h1>Thêm mới</h1>
+
+<div class="row">
+    <div class="col-md-7">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+            <div class="mb-2">
+                <label asp-for="VehicleType" class="form-label">Loại xe</label>
+                <select asp-for="VehicleType" class="form-select" id="vehicleType">
+                    <option value="ElectricCar">Xe điện</option>
+                    <option value="GasCar">Xe xăng</option>
+                </select>
+            </div>
+
+            <div class="mb-2">
+                <label asp-for="Model" class="form-label">Tên xe</label>
+                <input asp-for="Model" class="form-control" required />
+                <span asp-validation-for="Model" class="text-danger"></span>
+            </div>
+
+            <div class="mb-2">
+                <label asp-for="BranchId" class="form-label">Tên hãng xe</label>
+                <select asp-for="BranchId" class="form-select" asp-items="ViewBag.BranchId"></select>
+            </div>
+
+            <div class="mb-2">
+                <label asp-for="Price" class="form-label">Giá</label>
+                <input asp-for="Price" class="form-control" type="number" step="0.01" required />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+
+            <div class="mb-2">
+                <label asp-for="ImageUrl" class="form-label">Link hình ảnh</label>
+                <input asp-for="ImageUrl" class="form-control" />
+            </div>
+
+            <div id="gasFields" class="border rounded p-2 mb-2">
+                <label asp-for="FuelEff" class="form-label">Hiệu suất nhiên liệu (km/lít)</label>
+                <input asp-for="FuelEff" class="form-control" type="number" step="0.1" />
+                <span asp-validation-for="FuelEff" class="text-danger"></span>
+            </div>
+
+            <div id="electricFields" class="border rounded p-2 mb-2">
+                <div class="mb-2">
+                    <label asp-for="Battery" class="form-label">Dung lượng pin (kWh)</label>
+                    <input asp-for="Battery" class="form-control" type="number" step="0.1" />
+                    <span asp-validation-for="Battery" class="text-danger"></span>
+                </div>
+                <div>
+                    <label asp-for="RangeKm" class="form-label">Quãng đường tối đa (km)</label>
+                    <input asp-for="RangeKm" class="form-control" type="number" />
+                    <span asp-validation-for="RangeKm" class="text-danger"></span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Tạo mới</button>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-link">Quay lại danh sách</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        (function() {
+            const typeSelect = document.getElementById('vehicleType');
+            const gasFields = document.getElementById('gasFields');
+            const electricFields = document.getElementById('electricFields');
+
+            function toggleFields() {
+                const isElectric = typeSelect.value === 'ElectricCar';
+                electricFields.style.display = isElectric ? 'block' : 'none';
+                gasFields.style.display = isElectric ? 'none' : 'block';
+            }
+
+            typeSelect.addEventListener('change', toggleFields);
+            toggleFields();
+        })();
+    </script>
+}

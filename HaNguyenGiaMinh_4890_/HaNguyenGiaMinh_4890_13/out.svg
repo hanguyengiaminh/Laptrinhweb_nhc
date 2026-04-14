@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="320" viewBox="0 0 560 320" role="img" aria-label="Minh họa nội dung PDF">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f6cbd" />
+      <stop offset="100%" stop-color="#0b4f88" />
+    </linearGradient>
+  </defs>
+  <rect width="560" height="320" rx="28" fill="url(#bg)" />
+  <circle cx="468" cy="86" r="54" fill="#ffffff" opacity="0.75" />
+  <rect x="32" y="28" width="96" height="38" rx="19" fill="url(#badge)" />
+  <text x="80" y="52" text-anchor="middle" font-size="18" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">PDF</text>
+  <text x="36" y="104" font-size="34" font-weight="800" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Mã SP Tên sản phẩm Danh mục Tồn kho Đơn giá Giá…</text>
+  <text x="36" y="136" font-size="15" font-family="Segoe UI, Arial, sans-serif" fill="#475569">Năm Bảng Dữ Liệu Sản Phẩm - Năm Bản…</text>
+  <text x="36" y="170" font-size="18" font-family="Segoe UI, Arial, sans-serif" fill="#334155">Mã SP Tên sản phẩm Danh mục Tồn</text>
+  <text x="36" y="196" font-size="18" font-family="Segoe UI, Arial, sans-serif" fill="#334155">kho Đơn giá Giá trị tồn MB001 Sạc</text>
+  <text x="36" y="222" font-size="18" font-family="Segoe UI, Arial, sans-serif" fill="#334155">nhanh Anker 20W Phụ kiện 450</text>
+  <text x="36" y="248" font-size="18" font-family="Segoe UI, Arial, sans-serif" fill="#334155">350.000</text>
+
+  <text x="468" y="72" text-anchor="middle" font-size="16" font-weight="600" font-family="Segoe UI, Arial, sans-serif" fill="#475569">Số trang</text>
+  <text x="468" y="108" text-anchor="middle" font-size="32" font-weight="800" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">1</text>
+  <rect x="36" y="264" width="488" height="28" rx="14" fill="#ffffff" opacity="0.65" />
+  <text x="280" y="283" text-anchor="middle" font-size="14" font-weight="600" font-family="Segoe UI, Arial, sans-serif" fill="#334155">Dữ liệu minh họa được dựng từ nội dung PDF đang lưu trong SQL Server</text>
+</svg>

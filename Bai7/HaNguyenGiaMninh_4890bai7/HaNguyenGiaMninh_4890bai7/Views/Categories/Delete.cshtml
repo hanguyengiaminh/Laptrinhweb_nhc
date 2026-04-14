@@ -1,0 +1,16 @@
+@model Category
+@{
+    ViewData["Title"] = "Xóa danh mục";
+}
+
+<div class="admin-card p-4">
+    <h1 class="h3 mb-3">Xóa danh mục</h1>
+    <p>Bạn có chắc muốn xóa danh mục <strong>@Model.Name</strong> không?</p>
+    <p class="text-muted">Danh mục chỉ xóa được khi không còn sản phẩm nào đang liên kết.</p>
+
+    <form asp-action="DeleteConfirmed" method="post" class="d-flex gap-2">
+        <input type="hidden" name="id" value="@Model.Id" />
+        <button type="submit" class="btn btn-danger">Xóa danh mục</button>
+        <a class="btn btn-outline-secondary" asp-action="Index">Hủy</a>
+    </form>
+</div>

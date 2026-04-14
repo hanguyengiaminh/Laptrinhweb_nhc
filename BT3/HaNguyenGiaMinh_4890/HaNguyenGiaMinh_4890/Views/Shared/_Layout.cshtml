@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Thư Viện Sinh Viên</title>
+
+    <!-- Google Fonts: Playfair Display + Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/css/portal.css" />
+    @RenderSection("Styles", required: false)
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo-box">
+                <img src="~/images/logo.png" alt="Logo" class="logo-img" />
+            </div>
+
+            <div class="brand-box">
+                <div class="brand-title">📚 THƯ VIỆN SINH VIÊN</div>
+                <div class="brand-sub">Khoa CNTT — Hệ thống đăng ký chuyên ngành trực tuyến</div>
+            </div>
+
+            <div class="banner-box">
+                <img src="~/images/header.png" alt="Banner" class="banner-img" />
+            </div>
+        </div>
+
+        <!-- MENU -->
+        <nav class="top-nav">
+            <a asp-controller="Home" asp-action="Index" class="nav-item">📖 Trang Chủ</a>
+            <a asp-controller="Student" asp-action="Index" class="nav-item">📝 Đăng Ký Chuyên Ngành</a>
+            <a asp-controller="Student" asp-action="Stats" class="nav-item">📊 SV Đã Đăng Ký</a>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="page">
+        <div class="container">
+            @RenderBody()
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            📚 © @DateTime.Now.Year — Thư Viện Sinh Viên · Khoa CNTT · HaNguyenGiaMinh_4890
+        </div>
+    </footer>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

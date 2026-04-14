@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Ghi chú bài làm";
+}
+
+<section class="content-card">
+    <h1 class="section-title">@ViewData["Title"]</h1>
+    <p class="section-text">
+        Bài làm được xây dựng theo hướng thực hành cho chủ đề "Làm việc với tệp (Excel, PDF, DOCX...)" trong ASP.NET Core MVC.
+    </p>
+    <ul class="check-list">
+        <li>Bổ sung đăng ký, đăng nhập bằng ASP.NET Core Identity.</li>
+        <li>Phân quyền <code>Admin</code> cho các thao tác tải tệp lên và xuất báo cáo.</li>
+        <li>Lưu trữ tệp upload trực tiếp trong bảng <code>UploadedDocuments</code> của SQL Server.</li>
+        <li>Kiểm tra định dạng tệp hợp lệ và giới hạn kích thước trước khi lưu.</li>
+        <li>Chuyển dữ liệu tệp và dữ liệu sản phẩm sang lưu bằng SQL Server.</li>
+        <li>Xuất báo cáo mẫu cho Excel, PDF và DOCX bằng các thư viện phù hợp.</li>
+        <li>Toàn bộ thao tác tập trung trong một mô-đun <code>FileManager</code> để dễ trình bày và kiểm thử.</li>
+    </ul>
+</section>

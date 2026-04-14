@@ -1,0 +1,473 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\branches\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\branches\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\branches\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\branches\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\branches\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\branches\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\cars\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\cars\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\controllers\\electriccarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\controllers\\electriccarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\electriccars\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\electriccars\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\electriccars\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\electriccars\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\gascars\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\gascars\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\gascars\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\gascars\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\controllers\\gascarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\controllers\\gascarscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\branches\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\branches\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\views\\branches\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\views\\branches\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\models\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\models\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\models\\asm5context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\models\\asm5context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_kt\\asm5\\asm5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67B185FE-D729-C1BE-1243-6C929CAFB544}|ASM5\\ASM5.csproj|solutionrelative:asm5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ASM5\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ASM5\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-10T05:51:36.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\ElectricCars\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\ElectricCars\\Edit.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\ElectricCars\\Edit.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\ElectricCars\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:54:07.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Branches\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Index.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Branches\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T01:47:31.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "ASM5\\Models\\Branch.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\Branch.cs",
+              "RelativeToolTip": "ASM5\\Models\\Branch.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:36:22.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BranchesController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\BranchesController.cs",
+              "RelativeDocumentMoniker": "ASM5\\Controllers\\BranchesController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\BranchesController.cs",
+              "RelativeToolTip": "ASM5\\Controllers\\BranchesController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:48:01.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Details.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Branches\\Details.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Details.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Branches\\Details.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T01:47:26.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:05:26.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\ElectricCars\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\ElectricCars\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\ElectricCars\\Index.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\ElectricCars\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:54:16.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Branches\\Delete.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Delete.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Branches\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T01:47:23.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "ASM5\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "ASM5\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T03:17:48.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Cars\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Cars\\Create.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Cars\\Create.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Cars\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T03:23:30.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:07:30.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:07:29.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectricCarsController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\ElectricCarsController.cs",
+              "RelativeDocumentMoniker": "ASM5\\Controllers\\ElectricCarsController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\ElectricCarsController.cs",
+              "RelativeToolTip": "ASM5\\Controllers\\ElectricCarsController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAA/wGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:48:07.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\GasCars\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\GasCars\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\GasCars\\Index.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\GasCars\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:07:07.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:05:33.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:05:31.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Program.cs",
+              "RelativeDocumentMoniker": "ASM5\\Program.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Program.cs",
+              "RelativeToolTip": "ASM5\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAABwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:10:21.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\GasCars\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\GasCars\\Create.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\GasCars\\Create.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\GasCars\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T02:07:05.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GasCarsController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\GasCarsController.cs",
+              "RelativeDocumentMoniker": "ASM5\\Controllers\\GasCarsController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Controllers\\GasCarsController.cs",
+              "RelativeToolTip": "ASM5\\Controllers\\GasCarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:52:53.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Branches\\Edit.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Edit.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Branches\\Edit.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T01:47:29.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASM5\\Views\\Branches\\Create.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Views\\Branches\\Create.cshtml",
+              "RelativeToolTip": "ASM5\\Views\\Branches\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T01:47:19.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ASM5Context.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ASM5Context.cs",
+              "RelativeDocumentMoniker": "ASM5\\Models\\ASM5Context.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ASM5Context.cs",
+              "RelativeToolTip": "ASM5\\Models\\ASM5Context.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:36:11.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ElectricCar.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ElectricCar.cs",
+              "RelativeDocumentMoniker": "ASM5\\Models\\ElectricCar.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ElectricCar.cs",
+              "RelativeToolTip": "ASM5\\Models\\ElectricCar.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:36:27.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ASM5\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ASM5\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:26:02.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ASM5\\appsettings.Development.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\appsettings.Development.json",
+              "RelativeToolTip": "ASM5\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T01:24:16.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASM5\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASM5\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T01:24:07.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\appsettings.json",
+              "RelativeDocumentMoniker": "ASM5\\appsettings.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_KT\\ASM5\\ASM5\\appsettings.json",
+              "RelativeToolTip": "ASM5\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T01:10:18.487Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

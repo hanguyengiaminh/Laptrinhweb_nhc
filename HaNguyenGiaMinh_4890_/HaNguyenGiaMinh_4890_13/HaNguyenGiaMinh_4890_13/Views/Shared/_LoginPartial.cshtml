@@ -1,0 +1,36 @@
+﻿@using HaNguyenGiaMinh_4890_13.Data
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+@inject UserManager<IdentityUser> UserManager
+
+<ul class="navbar-nav auth-nav align-items-lg-center gap-2">
+@if (SignInManager.IsSignedIn(User))
+{
+    <li class="nav-item">
+        <a class="nav-link nav-pill" asp-area="" asp-controller="HrDocuments" asp-action="Index" title="Mở trang tài liệu nhân sự">
+            Xin chÃ o, @User.Identity?.Name
+        </a>
+    </li>
+    @if (User.IsInRole(AppRoleNames.Admin))
+    {
+        <li class="nav-item">
+            <span class="role-badge">Quáº£n trá»‹ viÃªn</span>
+        </li>
+    }
+    <li class="nav-item">
+        <form class="auth-form" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
+            <button type="submit" class="btn btn-soft btn-sm">ÄÄƒng xuáº¥t</button>
+        </form>
+    </li>
+}
+else
+{
+    <li class="nav-item">
+        <a class="btn btn-soft btn-sm" asp-area="Identity" asp-page="/Account/Login">ÄÄƒng nháº­p</a>
+    </li>
+    <li class="nav-item">
+        <a class="btn btn-brand btn-sm" asp-area="Identity" asp-page="/Account/Register">ÄÄƒng kÃ½</a>
+    </li>
+}
+</ul>
+

@@ -1,0 +1,71 @@
+@{
+    ViewData["Title"] = "ASP.NET Core MVC";
+}
+
+<section class="hero-panel mb-4">
+    <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+            <span class="eyebrow">ASP.NET Core MVC</span>
+            <h1 class="hero-title">Làm việc với tệp Excel, PDF và DOCX</h1>
+            <p class="hero-text">
+                Ứng dụng minh họa quy trình thao tác tệp trong ASP.NET Core MVC: đăng ký, đăng nhập, phân quyền quản trị viên,
+                tải tệp lên SQL Server, tải lại tệp đã lưu và xuất báo cáo ở ba định dạng thông dụng.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <a class="btn btn-brand" asp-controller="FileManager" asp-action="Index">Mở mô-đun tệp</a>
+                    <a class="btn btn-soft" asp-controller="Home" asp-action="Privacy">Xem ghi chú bài làm</a>
+                }
+                else
+                {
+                    <a class="btn btn-brand" asp-area="Identity" asp-page="/Account/Login">Đăng nhập</a>
+                    <a class="btn btn-soft" asp-area="Identity" asp-page="/Account/Register">Đăng ký</a>
+                }
+            </div>
+            <p class="hero-text mt-3 mb-0">
+                Người dùng đã đăng nhập có thể xem dữ liệu và tải tệp xuống. Tài khoản quản trị viên có thêm quyền tải tệp lên SQL Server và xuất báo cáo.
+            </p>
+        </div>
+        <div class="col-lg-5">
+            <div class="info-grid">
+                <article class="info-card">
+                    <span class="info-number">01</span>
+                    <h2>Đăng ký và đăng nhập</h2>
+                    <p>Sử dụng ASP.NET Core Identity để xác thực tài khoản trước khi truy cập mô-đun quản lý tệp.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">02</span>
+                    <h2>Phân quyền Admin</h2>
+                    <p>Quản trị viên được phép tải tệp lên, xuất báo cáo và quản lý dữ liệu được lưu bằng SQL Server.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">03</span>
+                    <h2>Lưu bằng SQL</h2>
+                    <p>Nội dung tệp tải lên và dữ liệu minh họa được lưu tập trung trong cơ sở dữ liệu để dễ quản lý.</p>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="row g-4">
+    <div class="col-lg-4">
+        <article class="feature-card">
+            <h2>Excel</h2>
+            <p>Tạo bảng báo cáo tồn kho có tiêu đề, dòng tổng hợp và dữ liệu đọc từ SQL Server.</p>
+        </article>
+    </div>
+    <div class="col-lg-4">
+        <article class="feature-card">
+            <h2>PDF</h2>
+            <p>Xuất báo cáo A4 từ dữ liệu trong cơ sở dữ liệu, có tiêu đề, bảng dữ liệu và chân trang đánh số.</p>
+        </article>
+    </div>
+    <div class="col-lg-4">
+        <article class="feature-card">
+            <h2>DOCX</h2>
+            <p>Tạo văn bản Word tổng hợp xác thực, phân quyền quản trị viên và dữ liệu được lưu bằng SQL.</p>
+        </article>
+    </div>
+</section>

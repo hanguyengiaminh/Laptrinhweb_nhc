@@ -1,0 +1,48 @@
+@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<section class="auth-shell">
+    <article class="content-card auth-card">
+        <span class="eyebrow">ASP.NET Core Identity</span>
+        <h1 class="hero-title auth-title">Tạo tài khoản mới</h1>
+        <p class="hero-text auth-text">
+            Người dùng mới có thể đăng ký để đăng nhập và xem dữ liệu. Quyền <strong>Admin</strong> được cấp riêng cho tài khoản quản trị.
+        </p>
+
+        <form method="post" asp-route-returnUrl="@Model.ReturnUrl" class="d-grid gap-3">
+            <div asp-validation-summary="ModelOnly" class="text-danger small"></div>
+
+            <div>
+                <label asp-for="Input.Email" class="form-label fw-semibold"></label>
+                <input asp-for="Input.Email" class="form-control form-control-lg" autocomplete="username" />
+                <span asp-validation-for="Input.Email" class="text-danger small"></span>
+            </div>
+
+            <div>
+                <label asp-for="Input.Password" class="form-label fw-semibold"></label>
+                <input asp-for="Input.Password" class="form-control form-control-lg" autocomplete="new-password" />
+                <span asp-validation-for="Input.Password" class="text-danger small"></span>
+            </div>
+
+            <div>
+                <label asp-for="Input.ConfirmPassword" class="form-label fw-semibold"></label>
+                <input asp-for="Input.ConfirmPassword" class="form-control form-control-lg" autocomplete="new-password" />
+                <span asp-validation-for="Input.ConfirmPassword" class="text-danger small"></span>
+            </div>
+
+            <button type="submit" class="btn btn-brand">Đăng ký</button>
+        </form>
+
+        <div class="auth-meta">
+            <span>Đã có tài khoản?</span>
+            <a asp-page="./Login" asp-route-returnUrl="@Model.ReturnUrl" class="muted-link">Quay lại đăng nhập</a>
+        </div>
+    </article>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

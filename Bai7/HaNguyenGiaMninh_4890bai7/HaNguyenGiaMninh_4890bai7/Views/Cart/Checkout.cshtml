@@ -1,0 +1,79 @@
+@model CheckoutViewModel
+@{
+    ViewData["Title"] = "Đặt hàng";
+}
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="checkout-card p-4">
+            <h1 class="h3 mb-3">Thông tin đặt hàng</h1>
+            <p class="text-muted">Nhập thông tin người nhận và chọn phương thức thanh toán phù hợp.</p>
+
+            <form asp-action="Checkout" method="post" class="row g-3">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="col-md-6">
+                    <label asp-for="CustomerName" class="form-label"></label>
+                    <input asp-for="CustomerName" class="form-control" />
+                    <span asp-validation-for="CustomerName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="PhoneNumber" class="form-label"></label>
+                    <input asp-for="PhoneNumber" class="form-control" />
+                    <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="ShippingAddress" class="form-label"></label>
+                    <input asp-for="ShippingAddress" class="form-control" />
+                    <span asp-validation-for="ShippingAddress" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="Notes" class="form-label"></label>
+                    <textarea asp-for="Notes" class="form-control" rows="4" placeholder="Ghi chú giao hàng, khung giờ nhận..."></textarea>
+                    <span asp-validation-for="Notes" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="PaymentMethod" class="form-label"></label>
+                    <select asp-for="PaymentMethod" asp-items="Html.GetEnumSelectList<PaymentMethod>()" class="form-select"></select>
+                    <div class="form-text">Chuyển khoản sẽ tạo đơn ở trạng thái chưa thanh toán để đối soát.</div>
+                </div>
+
+                <div class="col-12 d-flex flex-wrap gap-2">
+                    <button type="submit" class="btn btn-primary">Xác nhận đặt hàng</button>
+                    <a class="btn btn-outline-secondary" asp-action="Index">Quay lại giỏ hàng</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="summary-card p-4">
+            <h2 class="h5 mb-3">Đơn hàng của bạn</h2>
+            <ul class="list-clean">
+                @foreach (var item in Model.CartItems)
+                {
+                    <li class="py-3 d-flex justify-content-between gap-3">
+                        <div>
+                            <div class="fw-semibold">@item.Name</div>
+                            <div class="small text-muted">@item.Quantity x @item.Price.ToString("N0") đ</div>
+                        </div>
+                        <strong>@item.Subtotal.ToString("N0") đ</strong>
+                    </li>
+                }
+            </ul>
+
+            <div class="d-flex justify-content-between pt-3 mt-3 border-top">
+                <span class="fw-semibold">Tổng thanh toán</span>
+                <span class="fs-5 fw-bold text-primary">@Model.TotalAmount.ToString("N0") đ</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

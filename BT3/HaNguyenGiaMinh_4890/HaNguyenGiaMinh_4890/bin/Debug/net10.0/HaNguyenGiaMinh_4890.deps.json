@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "HaNguyenGiaMinh_4890/1.0.0": {
+        "runtime": {
+          "HaNguyenGiaMinh_4890.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HaNguyenGiaMinh_4890/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

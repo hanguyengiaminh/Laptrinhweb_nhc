@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_\\HaNguyenGiaMinh_4890_13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82FF1240-4027-4EC2-A1D4-86124F33E366}|HaNguyenGiaMinh_4890_13\\HaNguyenGiaMinh_4890_13.csproj|d:\\laptrinhwebisite\\hanguyengiaminh_4890_\\hanguyengiaminh_4890_13\\hanguyengiaminh_4890_13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82FF1240-4027-4EC2-A1D4-86124F33E366}|HaNguyenGiaMinh_4890_13\\HaNguyenGiaMinh_4890_13.csproj|solutionrelative:hanguyengiaminh_4890_13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_\\HaNguyenGiaMinh_4890_13\\HaNguyenGiaMinh_4890_13\\appsettings.json",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890_13\\appsettings.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\HaNguyenGiaMinh_4890_\\HaNguyenGiaMinh_4890_13\\HaNguyenGiaMinh_4890_13\\appsettings.json",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890_13\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-31T02:03:59.275Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

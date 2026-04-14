@@ -4,9 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GIAMINH WEB1013 - Tin tức</title>
+    <link rel="icon" href="image/G.png" type="image/png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="scroll-progress"><span id="progressBar"></span></div>
+
     <header>
       <h1>GIAMINH WEB1013</h1>
       <p>Kiến thức - Kinh nghiệm - Hỏi đáp</p>
@@ -37,10 +46,9 @@
                 >Thuật toán gây nghiện của TikTok nguy hiểm thế nào</a
               >
             </h3>
-            <div class="news-meta">Thứ năm, 6/1/2022, 08:00 (GMT+7)</div>
+            <div class="news-meta">Thứ năm, 6/1/2022</div>
             <p class="news-desc">
-              AI của TikTok được đánh giá hiểu người dùng còn hơn chính họ và
-              được ví như nhà tiên tri kỹ thuật số có thể dẫn dắt bất kỳ ai.
+              AI của TikTok được đánh giá hiểu người dùng còn hơn chính họ...
             </p>
           </div>
 
@@ -54,30 +62,27 @@
                 >Internet tiếp tục kém ổn định đến sau Tết Âm lịch</a
               >
             </h3>
-            <div class="news-meta">Thứ năm, 6/1/2022, 17:54 (GMT+7)</div>
+            <div class="news-meta">Thứ năm, 6/1/2022</div>
             <p class="news-desc">
-              Tuyến cáp biển quan trọng với Internet Việt Nam là APG bị lỗi lịch
-              sửa chữa và đến sau Tết âm lịch mới được khắc phục.
+              Tuyến cáp biển quan trọng với Internet Việt Nam là APG bị lỗi...
             </p>
           </div>
 
           <div class="news-item">
             <img
               src="https://file1.hutech.edu.vn/file/editor/homepage1/847114-dang-website-xuan-tinh-nguyen-2026.jpg"
-              alt="HUTECH 2026"
+              alt="HUTECH"
             />
             <h3>
               <a
                 href="https://www.hutech.edu.vn/homepage/tin-hutech/14631114-chien-dich-xuan-tinh-nguyen-hutech-2026-chinh-thuc-ra-quan-vao-2101-lan-toa-tinh-than-se-chia-dip-te"
                 target="_blank"
+                >Chiến dịch Xuân tình nguyện HUTECH 2026</a
               >
-                Chiến dịch Xuân tình nguyện HUTECH 2026 chính thức ra quân
-              </a>
             </h3>
-            <div class="news-meta">Thứ năm, 6/1/2022, 11:15 (GMT+7)</div>
+            <div class="news-meta">Thứ năm, 6/1/2022</div>
             <p class="news-desc">
-              Chiến dịch diễn ra từ 27/12/2025 đến 07/02/2026, là dịp để tuổi
-              trẻ HUTECH lan tỏa tinh thần sẻ chia.
+              Chiến dịch diễn ra từ 27/12/2025 đến 07/02/2026...
             </p>
           </div>
 
@@ -91,10 +96,9 @@
                 >Facebook chi bộn tiền giữ chân nhân viên sau bê bối</a
               >
             </h3>
-            <div class="news-meta">Thứ tư, 5/1/2022, 12:00 (GMT+7)</div>
+            <div class="news-meta">Thứ tư, 5/1/2022</div>
             <p class="news-desc">
-              Meta, công ty mẹ của Facebook, được cho là đã chi nhiều tiền để
-              tuyển dụng và giữ chân nhân viên sau hàng loạt bê bối.
+              Meta, công ty mẹ của Facebook, được cho là đã chi nhiều tiền...
             </p>
           </div>
         </div>
@@ -102,49 +106,61 @@
 
       <aside class="sidebar">
         <div class="widget">
-          <h3>Giải Trí</h3>
-
+          <h3>Giới thiệu</h3>
           <div class="video-wrap">
             <iframe
               src="https://www.youtube.com/embed/aqz-KE-bpKQ"
-              title="Video Giải Trí"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
               allowfullscreen
             ></iframe>
           </div>
-
           <p class="widget-note">
-            ASM WEB1013 là Assignment môn Xây dựng website
+            ASM WEB1013 - Assignment môn Xây dựng website
           </p>
         </div>
 
         <div class="widget">
           <h3>Follow Me</h3>
           <div class="social-icons">
-            <span class="fb">f</span>
-            <span class="tw">t</span>
-            <span class="yt">y</span>
-            <span class="in">i</span>
+            <a
+              href="https://www.facebook.com/giaminhjava"
+              class="fb"
+              target="_blank"
+            >
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://x.com/minhgiaha" class="tw" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a
+              href="https://www.youtube.com/@studentswhowanttopursueaca1707"
+              class="yt"
+              target="_blank"
+            >
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/tooi_la_minh?igsh=dml1cjY1MmtlYW5z"
+              class="in"
+              target="_blank"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
           </div>
         </div>
 
         <div class="widget">
           <h3>Liên hệ</h3>
           <p class="contact-line">Điện thoại: 0345437442</p>
-          <p class="contact-line">Email: minhgiaha.com</p>
+          <p class="contact-line">Email: minhgiaha@gmail.com</p>
         </div>
       </aside>
     </div>
 
-    <footer>Website bài tập lập trình website - Thuộc khoa CNTT</footer>
+    <footer>
+      Website bài tập lập trình website - Thuộc Hà Nguyễn Gia Minh
+    </footer>
+
+    <button id="backToTop" aria-label="Lên đầu trang">↑</button>
+    <script src="script.js"></script>
   </body>
 </html>

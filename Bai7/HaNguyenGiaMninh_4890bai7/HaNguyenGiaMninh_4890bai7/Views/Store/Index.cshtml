@@ -1,0 +1,360 @@
+@model StoreIndexViewModel
+@{
+    ViewData["Title"] = "Cửa hàng";
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+    var categoryImages = new[]
+    {
+        Url.Content("~/images/redstore/category-one.png"),
+        Url.Content("~/images/redstore/category-2.jpg"),
+        Url.Content("~/images/redstore/category4.jpg")
+    };
+    var brandImages = new[]
+    {
+        Url.Content("~/images/redstore/logo-godrej.png"),
+        Url.Content("~/images/redstore/logo-oppo.png"),
+        Url.Content("~/images/redstore/logo-coca-cola.png"),
+        Url.Content("~/images/redstore/logo-paypal.png"),
+        Url.Content("~/images/redstore/logo-philips.png")
+    };
+    var featuredProducts = Model.Products.Take(4).ToList();
+    var topCategories = Model.Categories.Take(3).ToList();
+}
+
+<section class="hero-block">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+            <div class="hero-banner-panel">
+                <img src="~/images/redstore/all-sports-banner.png" alt="Ảnh quảng bá thể thao" class="hero-visual" />
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="hero-control-panel">
+                <form asp-action="Index" method="get" class="hero-search">
+                    <div class="hero-panel-title">Tìm kiếm sản phẩm</div>
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="hero-input-wrap">
+                                <span class="hero-input-icon">&#128269;</span>
+                                <input type="text" name="keyword" value="@Model.Keyword" class="form-control hero-field" placeholder="Nhập tên hoặc mô tả sản phẩm..." />
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Danh mục</label>
+                            <select name="categoryId" class="form-select hero-field">
+                                <option value="">Tất cả danh mục</option>
+                                @foreach (var category in Model.Categories)
+                                {
+                                    if (Model.CategoryId == category.Id)
+                                    {
+                                        <option value="@category.Id" selected>@category.Name</option>
+                                    }
+                                    else
+                                    {
+                                        <option value="@category.Id">@category.Name</option>
+                                    }
+                                }
+                            </select>
+                        </div>
+                        <div class="col-12 d-flex flex-wrap gap-2">
+                            <button type="submit" class="btn btn-light hero-button">Tìm sản phẩm</button>
+                            <a class="btn btn-outline-light hero-button" asp-action="Index">Xóa bộ lọc</a>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <strong>@Model.TotalItems</strong>
+                        <span>kết quả hiện tại</span>
+                    </div>
+                    <div class="hero-stat hero-stat-center">
+                        <span class="hero-stat-arrow hero-stat-arrow-left">&#8249;</span>
+                        <strong>@Model.CurrentPage/@Model.TotalPages</strong>
+                        <span class="hero-stat-arrow hero-stat-arrow-right">&#8250;</span>
+                        <span>trang dữ liệu</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong>@Model.Categories.Count</strong>
+                        <span>danh mục sản phẩm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@if (topCategories.Count > 0)
+{
+    <section class="section-shell">
+        <div class="section-heading centered">
+            <p class="section-pretitle">Danh mục nổi bật</p>
+            <h2 class="section-title">Danh mục nổi bật</h2>
+        </div>
+
+        <div class="row g-4">
+            @for (var i = 0; i < topCategories.Count; i++)
+            {
+                var category = topCategories[i];
+                var categoryImage = categoryImages[i % categoryImages.Length];
+
+                <div class="col-md-4">
+                    <a class="category-banner" asp-action="Index" asp-route-categoryId="@category.Id" asp-route-keyword="@Model.Keyword">
+                        <img src="@categoryImage" alt="@category.Name" />
+                        <span class="category-banner-overlay"></span>
+                        <span class="category-banner-content">
+                            <small>Danh mục</small>
+                            <strong>@category.Name</strong>
+                        </span>
+                    </a>
+                </div>
+            }
+        </div>
+    </section>
+}
+
+@if (featuredProducts.Count > 0)
+{
+    <section class="section-shell">
+        <div class="section-heading centered">
+            <p class="section-pretitle">Sản phẩm nổi bật</p>
+            <h2 class="section-title">Sản phẩm nổi bật</h2>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var product in featuredProducts)
+            {
+                var description = product.Description ?? "Sản phẩm đang được cập nhật mô tả.";
+                if (description.Length > 88)
+                {
+                    description = $"{description[..88]}...";
+                }
+
+                <div class="col-md-6 col-xl-3">
+                    <div class="product-card">
+                        <div class="product-media">
+                            @if (!string.IsNullOrWhiteSpace(product.ImageUrl))
+                            {
+                                <img src="@product.ImageUrl" alt="@product.Name" />
+                            }
+                            else
+                            {
+                                <span>@product.Name[..Math.Min(2, product.Name.Length)]</span>
+                            }
+                        </div>
+                        <div class="product-card-body">
+                            <h3>@product.Name</h3>
+                            <div class="product-stars">★★★★★</div>
+                            <p>@description</p>
+                            <div class="product-meta">
+                                <strong>@product.Price.ToString("N0") đ</strong>
+                                <span>Tồn kho: @product.StockQuantity</span>
+                            </div>
+                            <div class="product-actions">
+                                <a class="btn btn-outline-primary btn-sm" asp-action="Details" asp-route-id="@product.Id">Chi tiết</a>
+                                <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                                    <input type="hidden" name="id" value="@product.Id" />
+                                    <input type="hidden" name="returnUrl" value="@returnUrl" />
+                                    <button type="submit" class="btn btn-primary btn-sm" @(product.StockQuantity == 0 ? "disabled" : null)>
+                                        Thêm giỏ
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+}
+
+<section class="section-shell">
+    <div class="section-heading centered">
+        <p class="section-pretitle">Danh sách sản phẩm</p>
+        <h2 class="section-title">Danh sách sản phẩm</h2>
+        <p class="section-note">Kết quả được xử lý bằng tìm kiếm, lọc danh mục và phân trang theo đúng Bài 7.</p>
+    </div>
+
+    <div class="catalog-toolbar">
+        <form asp-action="Index" method="get" class="row g-3 align-items-end">
+            <div class="col-lg-5">
+                <label class="form-label">Từ khóa</label>
+                <input type="text" name="keyword" value="@Model.Keyword" class="form-control" placeholder="Tìm theo tên hoặc mô tả..." />
+            </div>
+            <div class="col-lg-3">
+                <label class="form-label">Danh mục</label>
+                <select name="categoryId" class="form-select">
+                    <option value="">Tất cả danh mục</option>
+                    @foreach (var category in Model.Categories)
+                    {
+                        if (Model.CategoryId == category.Id)
+                        {
+                            <option value="@category.Id" selected>@category.Name</option>
+                        }
+                        else
+                        {
+                            <option value="@category.Id">@category.Name</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-lg-2">
+                <label class="form-label">Mỗi trang</label>
+                <select name="pageSize" class="form-select">
+                    @foreach (var size in new[] { 4, 6, 8, 12 })
+                    {
+                        if (Model.PageSize == size)
+                        {
+                            <option value="@size" selected>@size</option>
+                        }
+                        else
+                        {
+                            <option value="@size">@size</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-lg-2 d-grid">
+                <button type="submit" class="btn btn-primary">Áp dụng</button>
+            </div>
+        </form>
+    </div>
+
+    @if (Model.Products.Count == 0)
+    {
+        <div class="empty-state">
+            <h3>Không tìm thấy sản phẩm phù hợp</h3>
+            <p>Hãy thử đổi từ khóa tìm kiếm, danh mục hoặc số sản phẩm mỗi trang.</p>
+            <a class="btn btn-primary" asp-action="Index">Xem tất cả sản phẩm</a>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var product in Model.Products)
+            {
+                var description = product.Description ?? "Sản phẩm đang được cập nhật mô tả.";
+                if (description.Length > 88)
+                {
+                    description = $"{description[..88]}...";
+                }
+
+                <div class="col-md-6 col-xl-3">
+                    <div class="product-card">
+                        <div class="product-media">
+                            @if (!string.IsNullOrWhiteSpace(product.ImageUrl))
+                            {
+                                <img src="@product.ImageUrl" alt="@product.Name" />
+                            }
+                            else
+                            {
+                                <span>@product.Name[..Math.Min(2, product.Name.Length)]</span>
+                            }
+                        </div>
+                        <div class="product-card-body">
+                            <span class="product-tag">@product.Category?.Name</span>
+                            <h3>@product.Name</h3>
+                            <div class="product-stars">★★★★☆</div>
+                            <p>@description</p>
+                            <div class="product-meta">
+                                <strong>@product.Price.ToString("N0") đ</strong>
+                                <span>Tồn kho: @product.StockQuantity</span>
+                            </div>
+                            <div class="product-actions">
+                                <a class="btn btn-outline-primary btn-sm" asp-action="Details" asp-route-id="@product.Id">Chi tiết</a>
+                                <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                                    <input type="hidden" name="id" value="@product.Id" />
+                                    <input type="hidden" name="returnUrl" value="@returnUrl" />
+                                    <button type="submit" class="btn btn-primary btn-sm" @(product.StockQuantity == 0 ? "disabled" : null)>
+                                        Thêm giỏ
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <nav class="mt-5" aria-label="Phân trang sản phẩm">
+            <ul class="pagination justify-content-center">
+                @for (var i = 1; i <= Model.TotalPages; i++)
+                {
+                    <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@i"
+                           asp-route-pageSize="@Model.PageSize"
+                           asp-route-keyword="@Model.Keyword"
+                           asp-route-categoryId="@Model.CategoryId">
+                            @i
+                        </a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    }
+</section>
+
+<section class="section-shell">
+    <div class="offer-card">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+                <img src="~/images/redstore/exclusive Product.png" alt="Sản phẩm nổi bật độc quyền" class="offer-image" />
+            </div>
+            <div class="col-lg-7">
+                <p class="offer-kicker">Dành riêng cho Bài 7</p>
+                <h2>Giỏ hàng bằng Session, đặt hàng bằng EF Core và thanh toán cơ bản.</h2>
+                <p>Toàn bộ luồng mua hàng được nối với cơ sở dữ liệu: thêm giỏ, cập nhật số lượng, thanh toán, lưu đơn hàng, lưu chi tiết đơn và trừ tồn kho.</p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-light hero-button" asp-controller="Cart" asp-action="Index">Mở giỏ hàng</a>
+                    <a class="btn btn-outline-light hero-button" asp-action="Index">Mua thêm</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-shell">
+    <div class="section-heading centered">
+        <p class="section-pretitle">Điểm nhấn dự án</p>
+        <h2 class="section-title">Các khối chức năng chính</h2>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-number">01</div>
+                <h3>Tìm kiếm và lọc</h3>
+                <p>Người dùng tìm theo từ khóa, lọc theo danh mục và xem kết quả trong bố cục sản phẩm giống landing page bán hàng.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-number">02</div>
+                <h3>Giỏ hàng thông minh</h3>
+                <p>Sản phẩm được lưu trong Session, có cập nhật số lượng, xóa mặt hàng và kiểm tra tồn kho trước khi đặt.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-number">03</div>
+                <h3>Đặt hàng dễ dàng</h3>
+                <p>Form thanh toán thu thập thông tin người nhận, tạo đơn hàng và chi tiết đơn, hiển thị trang thành công sau khi lưu dữ liệu.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="logo-strip section-shell">
+    <div class="row justify-content-center align-items-center g-4">
+        @foreach (var brandImage in brandImages)
+        {
+            <div class="col-6 col-md-4 col-lg">
+                <div class="logo-item">
+                    <img src="@brandImage" alt="Thương hiệu đối tác" />
+                </div>
+            </div>
+        }
+    </div>
+</section>

@@ -1,0 +1,88 @@
+﻿@model HaNguyenGiaMinh_4890.ViewModels.PhanAnhChiTietVm
+@using HaNguyenGiaMinh_4890.Models
+@{
+    ViewData["Title"] = "Chi tiết phản ánh";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var x = Model.Item;
+}
+
+<div class="vn-card lib-animate">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div class="d-flex align-items-center gap-2">
+            <span style="font-size:1.4rem">📋</span>
+            <span class="vn-label mb-0" style="font-family:'Playfair Display',serif; font-size:1.15rem;">
+                Phản ánh #@x.Id
+            </span>
+        </div>
+        @if (x.TrangThai == TrangThaiPhanAnh.ChuaXuLy)
+        {
+            <span class="vn-chip red"><i class="fas fa-clock me-1"></i>Chưa xử lý</span>
+        }
+        else
+        {
+            <span class="vn-chip green"><i class="fas fa-check me-1"></i>Đã xử lý</span>
+        }
+    </div>
+
+    <!-- Detail Fields -->
+    <div class="lib-detail-grid">
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-heading me-1"></i> Tiêu đề</div>
+            <div class="lib-detail-field__value"><strong>@x.TieuDe</strong></div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="far fa-clock me-1"></i> Thời gian</div>
+            <div class="lib-detail-field__value">@x.ThoiGian.ToString("dd/MM/yyyy HH:mm")</div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-align-left me-1"></i> Nội dung</div>
+            <div class="lib-detail-field__value">@x.NoiDung</div>
+        </div>
+    </div>
+
+    @if (x.ImagePaths.Any())
+    {
+        <div class="mt-3">
+            <div class="lib-detail-field__label mb-2"><i class="far fa-image me-1"></i> Hình ảnh</div>
+            <div class="vn-preview" style="grid-template-columns:repeat(2,1fr)">
+                @foreach (var p in x.ImagePaths)
+                {
+                    <div class="vn-thumb" style="height:140px;border-style:solid;">
+                        <img src="@p" alt="img" />
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+    @if (!string.IsNullOrWhiteSpace(x.VideoPath))
+    {
+        <div class="mt-3">
+            <div class="lib-detail-field__label mb-2"><i class="fas fa-video me-1"></i> Video</div>
+            <video controls class="w-100 rounded-3 border">
+                <source src="@x.VideoPath" />
+            </video>
+        </div>
+    }
+
+    <div class="mt-3">
+        <div class="lib-detail-field__label mb-2"><i class="fas fa-clipboard-check me-1"></i> Kết quả xử lý</div>
+        @if (string.IsNullOrWhiteSpace(x.KetQua))
+        {
+            <div class="vn-help"><i class="fas fa-info-circle me-1"></i>Chưa có kết quả.</div>
+        }
+        else
+        {
+            <pre class="mb-0">@x.KetQua</pre>
+        }
+    </div>
+
+    <div class="d-flex gap-2 mt-4">
+        <a class="vn-linkbtn" href="/phananh">
+            <i class="fas fa-arrow-left"></i> Gửi phản ánh mới
+        </a>
+    </div>
+</div>

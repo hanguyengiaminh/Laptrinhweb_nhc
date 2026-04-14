@@ -1,0 +1,100 @@
+﻿@model IEnumerable<HaNguyenGiaMinh_4890.Models.PhanAnh>
+@using HaNguyenGiaMinh_4890.Models
+@{
+    ViewData["Title"] = "Quản trị phản ánh";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var items = Model.ToList();
+    var pending = items.Count(x => x.TrangThai == TrangThaiPhanAnh.ChuaXuLy);
+    var done = items.Count(x => x.TrangThai == TrangThaiPhanAnh.DaXuLy);
+}
+
+<!-- Admin Dashboard Header -->
+<div class="lib-admin-header lib-animate">
+    <div>
+        <div class="lib-admin-header__title">
+            <i class="fas fa-shield-halved me-2"></i>Bảng quản trị
+        </div>
+        <div style="color:rgba(255,255,255,0.65); font-size:0.85rem; margin-top:4px;">
+            Quản lý và xử lý các phản ánh sự việc
+        </div>
+    </div>
+    <div class="lib-admin-header__stats">
+        <div class="lib-stat">
+            <span class="lib-stat__number">@items.Count</span>
+            <span class="lib-stat__label">Tổng cộng</span>
+        </div>
+        <div class="lib-stat">
+            <span class="lib-stat__number" style="color:#fca5a5;">@pending</span>
+            <span class="lib-stat__label">Chưa xử lý</span>
+        </div>
+        <div class="lib-stat">
+            <span class="lib-stat__number" style="color:#86efac;">@done</span>
+            <span class="lib-stat__label">Đã xử lý</span>
+        </div>
+    </div>
+</div>
+
+<!-- List of reports -->
+<div class="vn-row">
+    @if (!items.Any())
+    {
+        <div class="vn-card" style="text-align:center; padding:40px;">
+            <div style="font-size:2.5rem; margin-bottom:12px;">📭</div>
+            <div class="vn-label" style="color:var(--lib-text-muted);">Chưa có phản ánh nào</div>
+            <div class="vn-help">Các phản ánh sẽ xuất hiện ở đây khi có người gửi.</div>
+        </div>
+    }
+
+    @{ int idx = 0; }
+    @foreach (var x in items)
+    {
+        var isPending = x.TrangThai == TrangThaiPhanAnh.ChuaXuLy;
+        <div class="vn-card lib-admin-item @(isPending ? "lib-admin-item--pending" : "lib-admin-item--done") lib-animate" style="animation-delay:@(idx * 0.08)s">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="vn-label mb-0" style="font-size:0.95rem;">
+                    <span style="color:var(--lib-text-muted); font-weight:600;">#@x.Id</span>
+                    — @x.TieuDe
+                </div>
+                @if (isPending)
+                {
+                    <span class="vn-chip red"><i class="fas fa-clock me-1"></i>Chưa xử lý</span>
+                }
+                else
+                {
+                    <span class="vn-chip green"><i class="fas fa-check me-1"></i>Đã xử lý</span>
+                }
+            </div>
+
+            <div class="vn-help mt-1">
+                <i class="far fa-calendar me-1"></i>@x.ThoiGian.ToString("dd/MM/yyyy HH:mm")
+            </div>
+            <div class="mt-2" style="font-size:0.92rem; color: var(--lib-text-secondary); line-height:1.5;">@x.NoiDung</div>
+
+            <div class="d-flex gap-2 mt-3 flex-wrap">
+                @if (isPending)
+                {
+                    <a class="vn-linkbtn accent" href="/admin/update?id=@x.Id">
+                        <i class="fas fa-pen-to-square"></i> Xử lý
+                    </a>
+                }
+                <a class="vn-linkbtn" href="/admin/details/@x.Id">
+                    <i class="fas fa-eye"></i> Chi tiết
+                </a>
+                <a class="vn-linkbtn danger" href="/admin/delete/@x.Id" data-del="1">
+                    <i class="fas fa-trash-can"></i> Xóa
+                </a>
+            </div>
+        </div>
+        idx++;
+    }
+</div>
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('a[data-del="1"]').forEach(a=>{
+          a.addEventListener('click', e=>{
+            if(!confirm("Bạn có chắc chắn muốn xóa phản ánh này?")) e.preventDefault();
+          });
+        });
+    </script>
+}

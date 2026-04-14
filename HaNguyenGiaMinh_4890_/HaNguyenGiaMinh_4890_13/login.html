@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>&#x110;&#x103;ng nh&#x1EAD;p - ASP.NET Core MVC</title>
+    <script type="importmap">{
+  "imports": {
+    "./js/site.js": "./js/site.xtxxf3hu2r.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "./lib/bootstrap/dist/js/bootstrap.bundle.6cfz1n2cew.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "./lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "./lib/bootstrap/dist/js/bootstrap.esm.min.jj8uyg4cgr.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "./lib/bootstrap/dist/js/bootstrap.esm.vr1egmr9el.js",
+    "./lib/bootstrap/dist/js/bootstrap.min.js": "./lib/bootstrap/dist/js/bootstrap.min.63fj8s7r0e.js",
+    "./lib/bootstrap/dist/js/bootstrap.js": "./lib/bootstrap/dist/js/bootstrap.notf2xhcfb.js",
+    "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js": "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.47otxtyo56.js",
+    "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js": "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.4v8eqarkd7.js",
+    "./lib/jquery-validation/dist/additional-methods.js": "./lib/jquery-validation/dist/additional-methods.83jwlth58m.js",
+    "./lib/jquery-validation/dist/additional-methods.min.js": "./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js",
+    "./lib/jquery-validation/dist/jquery.validate.js": "./lib/jquery-validation/dist/jquery.validate.lzl9nlhx6b.js",
+    "./lib/jquery-validation/dist/jquery.validate.min.js": "./lib/jquery-validation/dist/jquery.validate.min.ag7o75518u.js",
+    "./lib/jquery/dist/jquery.js": "./lib/jquery/dist/jquery.0i3buxo5is.js",
+    "./lib/jquery/dist/jquery.min.js": "./lib/jquery/dist/jquery.min.o1o13a6vjx.js",
+    "./lib/jquery/dist/jquery.slim.js": "./lib/jquery/dist/jquery.slim.2z0ns9nrw6.js",
+    "./lib/jquery/dist/jquery.slim.min.js": "./lib/jquery/dist/jquery.slim.min.muycvpuwrr.js"
+  }
+}</script>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css" />
+    <link rel="stylesheet" href="/css/site.6tekpexmjh.css" />
+    <link rel="stylesheet" href="/HaNguyenGiaMinh_4890_13.nqiwa5epd1.styles.css" />
+</head>
+<body>
+    <div b-bktp74t6x6 class="page-backdrop"></div>
+    <header b-bktp74t6x6 class="site-header">
+        <nav b-bktp74t6x6 class="navbar navbar-expand-lg app-nav">
+            <div b-bktp74t6x6 class="container">
+                <a class="navbar-brand brand-mark" href="/">ASP.NET Core MVC</a>
+                <button b-bktp74t6x6 class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span b-bktp74t6x6 class="navbar-toggler-icon"></span>
+                </button>
+                <div b-bktp74t6x6 class="navbar-collapse collapse" id="mainNav">
+                    <ul b-bktp74t6x6 class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li b-bktp74t6x6 class="nav-item">
+                            <a class="nav-link nav-pill" href="/">Trang chủ</a>
+                        </li>
+                        <li b-bktp74t6x6 class="nav-item">
+                            <a class="nav-link nav-pill" href="/FileManager">Quản lý tệp</a>
+                        </li>
+                        <li b-bktp74t6x6 class="nav-item">
+                            <a class="nav-link nav-pill" href="/Home/Privacy">Ghi chú</a>
+                        </li>
+                    </ul>
+                    <div b-bktp74t6x6 class="ms-lg-3 mt-3 mt-lg-0">
+                        
+<ul class="navbar-nav auth-nav align-items-lg-center gap-2">
+    <li class="nav-item">
+        <a class="btn btn-soft btn-sm" href="/Identity/Account/Login">Đăng nhập</a>
+    </li>
+    <li class="nav-item">
+        <a class="btn btn-brand btn-sm" href="/Identity/Account/Register">Đăng ký</a>
+    </li>
+</ul>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div b-bktp74t6x6 class="container page-shell">
+        <main b-bktp74t6x6 role="main" class="pb-3">
+            
+<section class="auth-shell">
+    <article class="content-card auth-card">
+        <span class="eyebrow">ASP.NET Core Identity</span>
+        <h1 class="hero-title auth-title">Đăng nhập hệ thống</h1>
+        <p class="hero-text auth-text">
+            Đăng nhập để xem dữ liệu tệp. Tài khoản thuộc vai trò <strong>Admin</strong> có thêm quyền tải tệp lên SQL Server và xuất báo cáo.
+        </p>
+
+        <form method="post" class="d-grid gap-3" action="/Identity/Account/Login?returnUrl=%2F">
+            
+
+            <div>
+                <label class="form-label fw-semibold" for="Input_Email">Email</label>
+                <input class="form-control form-control-lg" autocomplete="username" type="email" data-val="true" data-val-email="Email kh&#xF4;ng &#x111;&#xFA;ng &#x111;&#x1ECB;nh d&#x1EA1;ng." data-val-required="Vui l&#xF2;ng nh&#x1EAD;p email." id="Input_Email" name="Input.Email" value="" />
+                <span class="text-danger small field-validation-valid" data-valmsg-for="Input.Email" data-valmsg-replace="true"></span>
+            </div>
+
+            <div>
+                <label class="form-label fw-semibold" for="Input_Password">M&#x1EAD;t kh&#x1EA9;u</label>
+                <input class="form-control form-control-lg" autocomplete="current-password" type="password" data-val="true" data-val-required="Vui l&#xF2;ng nh&#x1EAD;p m&#x1EAD;t kh&#x1EA9;u." id="Input_Password" name="Input.Password" />
+                <span class="text-danger small field-validation-valid" data-valmsg-for="Input.Password" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" data-val="true" data-val-required="The Ghi nh&#x1EDB; &#x111;&#x103;ng nh&#x1EAD;p field is required." id="Input_RememberMe" name="Input.RememberMe" value="true" />
+                <label class="form-check-label" for="Input_RememberMe">Ghi nh&#x1EDB; &#x111;&#x103;ng nh&#x1EAD;p</label>
+            </div>
+
+            <button type="submit" class="btn btn-brand">Đăng nhập</button>
+        <input name="__RequestVerificationToken" type="hidden" value="CfDJ8AtkzaCdRHFOndOvLHiPkSezlm4xAqne-362XQqfTMeECkvzUOCigZDHygRgq9udfRJj3odRZEWI7XpatqpzZJMU0MAe38Srh0wW3JLZkznLLkYCElC_g2kf5Jv1HFkPRXxv-WJchrNKPcICNT6LZd0" /><input name="Input.RememberMe" type="hidden" value="false" /></form>
+
+        <div class="auth-meta">
+            <span>Chưa có tài khoản?</span>
+            <a class="muted-link" href="/Identity/Account/Register?returnUrl=%2F">Đăng ký ngay</a>
+        </div>
+    </article>
+</section>
+
+
+        </main>
+    </div>
+
+    <footer b-bktp74t6x6 class="footer-shell">
+        <div b-bktp74t6x6 class="container">
+            <span b-bktp74t6x6>ASP.NET Core MVC</span>
+            <span b-bktp74t6x6 class="footer-dot"></span>
+            <span b-bktp74t6x6>ASP.NET Core MVC - Làm việc với tệp</span>
+        </div>
+    </footer>
+    <script src="/lib/jquery/dist/jquery.min.o1o13a6vjx.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js"></script>
+    <script src="/js/site.xtxxf3hu2r.js"></script>
+    
+    
+    <script src="/Identity/lib/jquery-validation/dist/jquery.validate.js"></script>
+    <script src="/Identity/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js"></script>
+
+
+
+
+</body>
+</html>

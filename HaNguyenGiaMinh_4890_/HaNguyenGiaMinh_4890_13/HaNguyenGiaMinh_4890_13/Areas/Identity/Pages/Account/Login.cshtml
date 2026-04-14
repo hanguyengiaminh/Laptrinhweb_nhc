@@ -1,0 +1,47 @@
+@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
+
+<section class="auth-shell">
+    <article class="content-card auth-card">
+        <span class="eyebrow">ASP.NET Core Identity</span>
+        <h1 class="hero-title auth-title">Đăng nhập hệ thống</h1>
+        <p class="hero-text auth-text">
+            Đăng nhập để xem dữ liệu tệp. Tài khoản thuộc vai trò <strong>Admin</strong> có thêm quyền tải tệp lên SQL Server và xuất báo cáo.
+        </p>
+
+        <form method="post" asp-route-returnUrl="@Model.ReturnUrl" class="d-grid gap-3">
+            <div asp-validation-summary="ModelOnly" class="text-danger small"></div>
+
+            <div>
+                <label asp-for="Input.Email" class="form-label fw-semibold"></label>
+                <input asp-for="Input.Email" class="form-control form-control-lg" autocomplete="username" />
+                <span asp-validation-for="Input.Email" class="text-danger small"></span>
+            </div>
+
+            <div>
+                <label asp-for="Input.Password" class="form-label fw-semibold"></label>
+                <input asp-for="Input.Password" class="form-control form-control-lg" autocomplete="current-password" />
+                <span asp-validation-for="Input.Password" class="text-danger small"></span>
+            </div>
+
+            <div class="form-check">
+                <input asp-for="Input.RememberMe" class="form-check-input" />
+                <label asp-for="Input.RememberMe" class="form-check-label"></label>
+            </div>
+
+            <button type="submit" class="btn btn-brand">Đăng nhập</button>
+        </form>
+
+        <div class="auth-meta">
+            <span>Chưa có tài khoản?</span>
+            <a asp-page="./Register" asp-route-returnUrl="@Model.ReturnUrl" class="muted-link">Đăng ký ngay</a>
+        </div>
+    </article>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

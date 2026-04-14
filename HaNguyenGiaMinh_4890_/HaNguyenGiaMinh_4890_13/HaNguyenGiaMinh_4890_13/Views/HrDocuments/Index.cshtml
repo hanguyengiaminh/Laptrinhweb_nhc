@@ -1,0 +1,224 @@
+﻿@model HaNguyenGiaMinh_4890_13.Models.HrDocumentDashboardViewModel
+@{
+    ViewData["Title"] = "Tài liệu nhân sự";
+}
+
+<section class="page-heading mb-4">
+    <span class="eyebrow">File Export</span>
+    <h1 class="hero-title mb-2">Hồ sơ, hợp đồng và bảng lương</h1>
+    <p class="hero-text mb-0">
+        Mô-đun này trình bày dữ liệu nhân sự mẫu đang lưu trong SQL Server và cho phép tải trực tiếp ra Excel, PDF hoặc DOCX.
+    </p>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div>
+                <h2 class="section-title mb-1">Phiên làm việc hiện tại</h2>
+                <p class="section-text mb-0">Tài khoản đăng nhập: <strong>@Model.CurrentUserName</strong></p>
+            </div>
+            <div class="summary-badge">SQL Server + Excel + PDF + DOCX</div>
+        </div>
+    </article>
+</section>
+
+<section class="row g-4 mb-4">
+    <div class="col-md-3">
+        <article class="info-card h-100">
+            <span class="info-number">01</span>
+            <h2>Hồ sơ nhân sự</h2>
+            <p>@Model.ProfileCount hồ sơ đang sẵn sàng xuất file.</p>
+        </article>
+    </div>
+    <div class="col-md-3">
+        <article class="info-card h-100">
+            <span class="info-number">02</span>
+            <h2>Hợp đồng lao động</h2>
+            <p>@Model.ContractCount hợp đồng đang sẵn sàng xuất file.</p>
+        </article>
+    </div>
+    <div class="col-md-3">
+        <article class="info-card h-100">
+            <span class="info-number">03</span>
+            <h2>Bảng lương</h2>
+            <p>@Model.PayrollCount bản ghi lương đã được chuẩn bị.</p>
+        </article>
+    </div>
+    <div class="col-md-3">
+        <article class="info-card h-100">
+            <span class="info-number">04</span>
+            <h2>Tổng thực lĩnh</h2>
+            <p><strong>@Model.TotalNetPayroll.ToString("N0") VNĐ</strong></p>
+        </article>
+    </div>
+</section>
+
+<section class="row g-4 mb-4">
+    <div class="col-lg-4">
+        <article class="content-card h-100">
+            <h2 class="section-title">Xuất hồ sơ nhân sự</h2>
+            <p class="section-text">Tải bảng hồ sơ theo từng định dạng để nộp báo cáo hoặc trình bày demo.</p>
+            <div class="action-group">
+                <a class="export-card export-excel" asp-action="ExportProfilesExcel"><span class="export-label">Excel</span><strong>ho-so-nhan-su.xlsx</strong><small>Bảng thông tin nhân viên.</small></a>
+                <a class="export-card export-pdf" asp-action="ExportProfilesPdf"><span class="export-label">PDF</span><strong>ho-so-nhan-su.pdf</strong><small>Bản in báo cáo hồ sơ.</small></a>
+                <a class="export-card export-docx" asp-action="ExportProfilesWord"><span class="export-label">DOCX</span><strong>ho-so-nhan-su.docx</strong><small>Tài liệu Word có bảng hồ sơ.</small></a>
+            </div>
+        </article>
+    </div>
+    <div class="col-lg-4">
+        <article class="content-card h-100">
+            <h2 class="section-title">Xuất hợp đồng</h2>
+            <p class="section-text">Tải danh sách hợp đồng lao động đang quản lý theo đúng nhóm dữ liệu riêng.</p>
+            <div class="action-group">
+                <a class="export-card export-excel" asp-action="ExportContractsExcel"><span class="export-label">Excel</span><strong>hop-dong-lao-dong.xlsx</strong><small>Dữ liệu hợp đồng theo bảng.</small></a>
+                <a class="export-card export-pdf" asp-action="ExportContractsPdf"><span class="export-label">PDF</span><strong>hop-dong-lao-dong.pdf</strong><small>Báo cáo PDF hợp đồng.</small></a>
+                <a class="export-card export-docx" asp-action="ExportContractsWord"><span class="export-label">DOCX</span><strong>hop-dong-lao-dong.docx</strong><small>Tài liệu Word cho hợp đồng.</small></a>
+            </div>
+        </article>
+    </div>
+    <div class="col-lg-4">
+        <article class="content-card h-100">
+            <h2 class="section-title">Xuất bảng lương</h2>
+            <p class="section-text">Xuất file lương để minh họa thao tác xử lý dữ liệu nội bộ bằng nhiều định dạng.</p>
+            <div class="action-group">
+                <a class="export-card export-excel" asp-action="ExportPayrollExcel"><span class="export-label">Excel</span><strong>bang-luong.xlsx</strong><small>Bảng lương theo kỳ.</small></a>
+                <a class="export-card export-pdf" asp-action="ExportPayrollPdf"><span class="export-label">PDF</span><strong>bang-luong.pdf</strong><small>Báo cáo PDF lương.</small></a>
+                <a class="export-card export-docx" asp-action="ExportPayrollWord"><span class="export-label">DOCX</span><strong>bang-luong.docx</strong><small>Tài liệu Word cho lương.</small></a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+            <div>
+                <h2 class="section-title mb-1">Xuất tổng hợp</h2>
+                <p class="section-text mb-0">Sinh một file tổng hợp chứa cả hồ sơ, hợp đồng và bảng lương.</p>
+            </div>
+            <div class="action-group">
+                <a class="btn btn-soft" asp-action="ExportSummaryExcel">Tải Excel</a>
+                <a class="btn btn-soft" asp-action="ExportSummaryPdf">Tải PDF</a>
+                <a class="btn btn-brand" asp-action="ExportSummaryWord">Tải DOCX</a>
+            </div>
+        </div>
+    </article>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <h2 class="section-title mb-3">Bảng hồ sơ nhân sự</h2>
+        <div class="table-responsive">
+            <table class="table table-modern align-middle">
+                <thead>
+                    <tr>
+                        <th>Mã NV</th>
+                        <th>Họ và tên</th>
+                        <th>Phòng ban</th>
+                        <th>Chức vụ</th>
+                        <th>SĐT</th>
+                        <th>Email</th>
+                        <th>Ngày sinh</th>
+                        <th>Địa chỉ</th>
+                        <th class="text-end">Lương cơ bản</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var item in Model.EmployeeProfiles)
+                {
+                    <tr>
+                        <td><strong>@item.EmployeeCode</strong></td>
+                        <td>@item.FullName</td>
+                        <td>@item.Department</td>
+                        <td>@item.Position</td>
+                        <td>@item.PhoneNumber</td>
+                        <td>@item.Email</td>
+                        <td>@item.BirthDate.ToString("dd/MM/yyyy")</td>
+                        <td>@item.Address</td>
+                        <td class="text-end">@item.BaseSalary.ToString("N0")</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </article>
+</section>
+
+<section class="mb-4">
+    <article class="content-card">
+        <h2 class="section-title mb-3">Bảng hợp đồng lao động</h2>
+        <div class="table-responsive">
+            <table class="table table-modern align-middle">
+                <thead>
+                    <tr>
+                        <th>Mã HĐ</th>
+                        <th>Mã NV</th>
+                        <th>Nhân viên</th>
+                        <th>Loại hợp đồng</th>
+                        <th>Hiệu lực</th>
+                        <th>Hết hạn</th>
+                        <th class="text-end">Lương</th>
+                        <th class="text-end">Phụ cấp</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var item in Model.EmploymentContracts)
+                {
+                    <tr>
+                        <td><strong>@item.ContractCode</strong></td>
+                        <td>@item.EmployeeCode</td>
+                        <td>@item.EmployeeName</td>
+                        <td>@item.ContractType</td>
+                        <td>@item.EffectiveDate.ToString("dd/MM/yyyy")</td>
+                        <td>@item.ExpirationDate.ToString("dd/MM/yyyy")</td>
+                        <td class="text-end">@item.Salary.ToString("N0")</td>
+                        <td class="text-end">@item.Allowance.ToString("N0")</td>
+                        <td>@item.Status</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </article>
+</section>
+
+<section>
+    <article class="content-card">
+        <h2 class="section-title mb-3">Bảng lương</h2>
+        <div class="table-responsive">
+            <table class="table table-modern align-middle">
+                <thead>
+                    <tr>
+                        <th>Kỳ lương</th>
+                        <th>Mã NV</th>
+                        <th>Nhân viên</th>
+                        <th class="text-center">Ngày công</th>
+                        <th class="text-center">Tăng ca</th>
+                        <th class="text-end">Thưởng</th>
+                        <th class="text-end">Khấu trừ</th>
+                        <th class="text-end">Thực lĩnh</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var item in Model.PayrollRecords)
+                {
+                    <tr>
+                        <td><strong>@item.PayrollPeriod</strong></td>
+                        <td>@item.EmployeeCode</td>
+                        <td>@item.EmployeeName</td>
+                        <td class="text-center">@item.WorkingDays</td>
+                        <td class="text-center">@item.OvertimeHours</td>
+                        <td class="text-end">@item.Bonus.ToString("N0")</td>
+                        <td class="text-end">@item.Deduction.ToString("N0")</td>
+                        <td class="text-end">@item.NetAmount.ToString("N0")</td>
+                        <td>@item.Status</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </article>
+</section>

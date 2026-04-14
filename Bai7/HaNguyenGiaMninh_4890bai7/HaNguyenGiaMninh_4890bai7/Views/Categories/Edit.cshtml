@@ -1,0 +1,20 @@
+@model Category
+@{
+    ViewData["Title"] = "Sửa danh mục";
+}
+
+<div class="admin-card p-4">
+    <h1 class="h3 mb-3">Cập nhật danh mục</h1>
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+        <partial name="_Form" model="Model" />
+        <div class="mt-4 d-flex gap-2">
+            <button type="submit" class="btn btn-primary">Cập nhật</button>
+            <a class="btn btn-outline-secondary" asp-action="Index">Quay lại</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

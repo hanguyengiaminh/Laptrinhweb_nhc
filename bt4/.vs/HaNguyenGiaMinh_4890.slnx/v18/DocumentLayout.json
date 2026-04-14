@@ -1,0 +1,481 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LapTrinhWebisite\\bt4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\wwwroot\\phananhxuviec.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\wwwroot\\phananhxuviec.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\phananh\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\phananh\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\phananh\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\phananh\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\admin\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\admin\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\viewmodels\\phananhchitietvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\viewmodels\\phananhchitietvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\viewmodels\\phananhcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\viewmodels\\phananhcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\viewmodels\\phananhxulyvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\viewmodels\\phananhxulyvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\wwwroot\\css\\vnapp.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\wwwroot\\css\\vnapp.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\wwwroot\\css\\portal.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\wwwroot\\css\\portal.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\views\\phananh\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\views\\phananh\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\controllers\\phananhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\controllers\\phananhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\services\\inmemoryphananhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\services\\inmemoryphananhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\services\\iphananhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\services\\iphananhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\hanguyengiaminh_4890.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\hanguyengiaminh_4890.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|d:\\laptrinhwebisite\\bt4\\hanguyengiaminh_4890\\models\\phananh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D5C8D5-AA86-F9E5-A486-65178959C88E}|HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj|solutionrelative:hanguyengiaminh_4890\\models\\phananh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T19:37:10.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T19:40:39.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Index.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Index.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Index.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAACsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:10:12.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "phananhxuviec.ico -  [English (United States)] - Icon [255x256, 32 bit, BMP]",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\phananhxuviec.ico",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\wwwroot\\phananhxuviec.ico",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\phananhxuviec.ico -  [English (United States)] - Icon [255x256, 32 bit, BMP]",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\wwwroot\\phananhxuviec.ico -  [English (United States)] - Icon [255x256, 32 bit, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-03-04T20:14:12.125Z",
+              "EditorCaption": " -  [English (United States)] - Icon [255x256, 32 bit, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhanAnhChiTietVm.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhChiTietVm.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhChiTietVm.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhChiTietVm.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhChiTietVm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:14:36.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T03:50:52.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFEVAAAAAAAAAAAUwBIVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-04T20:19:12.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-04T20:25:34.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Update.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Admin\\Update.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Update.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Admin\\Update.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:13:09.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:12:45.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Details.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\Admin\\Details.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\Admin\\Details.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\Admin\\Details.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:13:29.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\ChiTiet.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\ChiTiet.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\ChiTiet.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:11:12.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhanAnhCreateVm.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhCreateVm.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhCreateVm.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhCreateVm.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhCreateVm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:07:39.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:56:33.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PhanAnhXuLyVm.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhXuLyVm.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhXuLyVm.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhXuLyVm.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\ViewModels\\PhanAnhXuLyVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:08:11.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T19:39:48.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T19:39:46.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "vnapp.css",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\css\\vnapp.css",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\wwwroot\\css\\vnapp.css",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\css\\vnapp.css",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\wwwroot\\css\\vnapp.css",
+              "ViewState": "AgIAADYBAAAAAAAAAAAkwEEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-03T06:01:18.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "portal.css",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\css\\portal.css",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\wwwroot\\css\\portal.css",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\wwwroot\\css\\portal.css",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\wwwroot\\css\\portal.css",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-03T03:51:42.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T06:53:52.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\appsettings.json",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\appsettings.json",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\appsettings.json",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T06:53:21.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Thanks.cshtml",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Thanks.cshtml",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Thanks.cshtml",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Thanks.cshtml",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Views\\PhanAnh\\Thanks.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:10:55.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PhanAnhController.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Controllers\\PhanAnhController.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Controllers\\PhanAnhController.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Controllers\\PhanAnhController.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Controllers\\PhanAnhController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:56:06.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InMemoryPhanAnhRepository.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Services\\InMemoryPhanAnhRepository.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Services\\InMemoryPhanAnhRepository.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Services\\InMemoryPhanAnhRepository.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Services\\InMemoryPhanAnhRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:09:36.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPhanAnhRepository.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Services\\IPhanAnhRepository.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Services\\IPhanAnhRepository.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Services\\IPhanAnhRepository.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Services\\IPhanAnhRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:09:17.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HaNguyenGiaMinh_4890.csproj",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\HaNguyenGiaMinh_4890.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T04:06:15.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Program.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Program.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Program.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAMwAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:02:27.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:56:55.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PhanAnh.cs",
+              "DocumentMoniker": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Models\\PhanAnh.cs",
+              "RelativeDocumentMoniker": "HaNguyenGiaMinh_4890\\Models\\PhanAnh.cs",
+              "ToolTip": "D:\\LapTrinhWebisite\\bt4\\HaNguyenGiaMinh_4890\\Models\\PhanAnh.cs",
+              "RelativeToolTip": "HaNguyenGiaMinh_4890\\Models\\PhanAnh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:56:53.286Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

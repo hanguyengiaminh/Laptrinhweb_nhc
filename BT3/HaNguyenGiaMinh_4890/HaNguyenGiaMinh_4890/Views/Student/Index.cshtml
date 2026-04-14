@@ -1,0 +1,47 @@
+﻿@model HaNguyenGiaMinh_4890.Models.StudentRegisterVM
+@using HaNguyenGiaMinh_4890.Models
+
+@{
+    ViewData["Title"] = "Đăng ký chuyên ngành";
+}
+
+<div class="card">
+    <div class="card-header">ĐĂNG KÝ CHUYÊN NGÀNH</div>
+    <div class="card-body">
+        <form asp-controller="Student" asp-action="ShowKQ" method="post">
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly" style="color:red; font-weight:700;"></div>
+
+            <div class="form-row">
+                <label>MSSV</label>
+                <input asp-for="MSSV" />
+                <span asp-validation-for="MSSV" style="color:red;"></span>
+            </div>
+
+            <div class="form-row">
+                <label>Họ tên</label>
+                <input asp-for="HoTen" />
+                <span asp-validation-for="HoTen" style="color:red;"></span>
+            </div>
+
+            <div class="form-row">
+                <label>Điểm TB</label>
+                <input asp-for="DiemTB" type="number" step="0.1" />
+                <span asp-validation-for="DiemTB" style="color:red;"></span>
+            </div>
+
+            <div class="form-row">
+                <label>Chuyên ngành</label>
+                <select asp-for="ChuyenNganh" asp-items="Html.GetEnumSelectList<ChuyenNganh>()"></select>
+                <span asp-validation-for="ChuyenNganh" style="color:red;"></span>
+            </div>
+
+            <button class="btn" type="submit">Đăng ký</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

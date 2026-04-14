@@ -1,0 +1,73 @@
+﻿@model ASM5.Models.CarSearchViewModel
+
+@{
+    ViewData["Title"] = "Tìm kiếm";
+}
+
+<h1>Tìm kiếm</h1>
+
+<form asp-action="Search" method="get" class="mb-4">
+    <div class="mb-2">
+        <label asp-for="BranchId" class="form-label">Hãng xe:</label>
+        <select asp-for="BranchId" class="form-select" asp-items="ViewBag.BranchId">
+            <option value="">-- Chọn hãng xe --</option>
+        </select>
+    </div>
+
+    <div class="mb-2">
+        <label asp-for="VehicleType" class="form-label">Loại xe:</label>
+        <select asp-for="VehicleType" class="form-select">
+            <option value="">-- Chọn loại xe --</option>
+            <option value="GasCar">Xe xăng</option>
+            <option value="ElectricCar">Xe điện</option>
+        </select>
+    </div>
+
+    <div class="mb-2">
+        <label class="form-label">Khoảng giá:</label>
+        <div class="row g-2">
+            <div class="col-md-6">
+                <input asp-for="MinPrice" type="number" step="0.01" class="form-control" placeholder="Giá thấp nhất" />
+            </div>
+            <div class="col-md-6">
+                <input asp-for="MaxPrice" type="number" step="0.01" class="form-control" placeholder="Giá cao nhất" />
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+</form>
+
+@if (Model.HasSearched)
+{
+    <h3>Kết quả tìm kiếm</h3>
+
+    @if (!Model.Results.Any())
+    {
+        <p>Không tìm thấy kết quả nào.</p>
+    }
+    else
+    {
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Hãng xe</th>
+                    <th>Loại xe</th>
+                    <th>Mẫu xe</th>
+                    <th>Giá bán</th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var item in Model.Results)
+            {
+                <tr>
+                    <td>@item.BranchName</td>
+                    <td>@(item.VehicleType == "GasCar" ? "Xe xăng" : "Xe điện")</td>
+                    <td>@item.Model</td>
+                    <td>$@item.Price.ToString("N2")</td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    }
+}

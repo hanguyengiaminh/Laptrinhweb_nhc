@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Length: 1692
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+Date: Tue, 31 Mar 2026 03:16:01 GMT
+Server: Kestrel
+Content-Disposition: attachment; filename="N_m B_ng D_ Li_u S_n Ph_m - N_m B_ng D_ Li_u S_n Ph_m-trich-xuat.docx"; filename*=UTF-8''N%C4%83m%20B%E1%BA%A3ng%20D%E1%BB%AF%20Li%E1%BB%87u%20S%E1%BA%A3n%20Ph%E1%BA%A9m%20-%20N%C4%83m%20B%E1%BA%A3ng%20D%E1%BB%AF%20Li%E1%BB%87u%20S%E1%BA%A3n%20Ph%E1%BA%A9m-trich-xuat.docx
+

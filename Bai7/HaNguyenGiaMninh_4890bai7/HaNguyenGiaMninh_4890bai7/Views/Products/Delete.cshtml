@@ -1,0 +1,32 @@
+@model Product
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+}
+
+<div class="admin-card p-4">
+    <h1 class="h3 mb-3">Xóa sản phẩm</h1>
+    <p>Bạn có chắc muốn xóa sản phẩm <strong>@Model.Name</strong> không?</p>
+
+    <div class="summary-card p-3 mb-3">
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="small text-muted">Danh mục</div>
+                <div class="fw-semibold">@Model.Category?.Name</div>
+            </div>
+            <div class="col-md-4">
+                <div class="small text-muted">Giá</div>
+                <div class="fw-semibold">@Model.Price.ToString("N0") đ</div>
+            </div>
+            <div class="col-md-4">
+                <div class="small text-muted">Tồn kho</div>
+                <div class="fw-semibold">@Model.StockQuantity</div>
+            </div>
+        </div>
+    </div>
+
+    <form asp-action="DeleteConfirmed" method="post" class="d-flex gap-2">
+        <input type="hidden" name="id" value="@Model.Id" />
+        <button type="submit" class="btn btn-danger">Xóa sản phẩm</button>
+        <a class="btn btn-outline-secondary" asp-action="Index">Hủy</a>
+    </form>
+</div>

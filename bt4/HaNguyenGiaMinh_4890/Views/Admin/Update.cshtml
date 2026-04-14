@@ -1,0 +1,84 @@
+﻿@model HaNguyenGiaMinh_4890.ViewModels.PhanAnhXuLyVm
+@{
+    ViewData["Title"] = "Xử lý phản ánh";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="vn-card lib-animate">
+    <div class="d-flex align-items-center gap-2 mb-3">
+        <span style="font-size:1.3rem">⚡</span>
+        <span class="vn-label mb-0" style="font-family:'Playfair Display',serif; font-size:1.15rem;">
+            Xử lý phản ánh #@Model.Id
+        </span>
+    </div>
+
+    <div class="vn-help mb-3" style="padding:10px 14px; background:var(--lib-bg-warm); border-radius:var(--lib-radius); border:1px solid var(--lib-border);">
+        <i class="fas fa-info-circle me-1" style="color:var(--lib-accent)"></i>
+        Thông tin phản ánh (chỉ đọc)
+    </div>
+
+    <!-- Read-only detail fields -->
+    <div class="lib-detail-grid mb-3">
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-heading me-1"></i> Tiêu đề</div>
+            <div class="lib-detail-field__value"><strong>@Model.TieuDe</strong></div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="far fa-clock me-1"></i> Thời gian</div>
+            <div class="lib-detail-field__value">@Model.ThoiGian.ToString("dd/MM/yyyy HH:mm")</div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-align-left me-1"></i> Nội dung</div>
+            <div class="lib-detail-field__value">@Model.NoiDung</div>
+        </div>
+    </div>
+
+    @if (Model.HinhAnhPaths.Any())
+    {
+        <div class="mb-3">
+            <div class="lib-detail-field__label mb-2"><i class="far fa-image me-1"></i> Hình ảnh</div>
+            <div class="vn-preview" style="grid-template-columns:repeat(2,1fr)">
+                @foreach (var p in Model.HinhAnhPaths)
+                {
+                    <div class="vn-thumb" style="height:140px;border-style:solid;">
+                        <img src="@p" alt="img" />
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+    @if (!string.IsNullOrWhiteSpace(Model.VideoPath))
+    {
+        <div class="mb-3">
+            <div class="lib-detail-field__label mb-2"><i class="fas fa-video me-1"></i> Video</div>
+            <video controls class="w-100 rounded-3 border">
+                <source src="@Model.VideoPath" />
+            </video>
+        </div>
+    }
+
+    <hr style="border-color: var(--lib-border);" />
+
+    <!-- Process Form -->
+    <form asp-action="UpdateSave" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="vn-label vn-required">
+            <i class="fas fa-pen me-2" style="color:var(--lib-accent)"></i>Kết quả xử lý (5 dòng)
+        </div>
+        <textarea asp-for="KetQua" class="form-control vn-control" rows="5" required
+                  placeholder="Nhập kết quả xử lý phản ánh..."></textarea>
+        <span class="text-danger small">@Html.ValidationMessageFor(m => m.KetQua)</span>
+
+        <div class="d-flex gap-2 mt-4">
+            <a class="vn-linkbtn" href="/admin">
+                <i class="fas fa-arrow-left"></i> Hủy
+            </a>
+            <button class="vn-btn vn-btn--accent" type="submit" style="width:auto; padding:12px 24px;">
+                <i class="fas fa-save me-2"></i>Lưu xử lý
+            </button>
+        </div>
+    </form>
+</div>

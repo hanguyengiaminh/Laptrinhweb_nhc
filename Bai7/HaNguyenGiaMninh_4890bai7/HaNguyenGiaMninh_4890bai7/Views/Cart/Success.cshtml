@@ -1,0 +1,79 @@
+@model CheckoutSuccessViewModel
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+    var transferCode = $"DH{Model.OrderId:D5}";
+}
+
+<div class="surface-card p-4 p-lg-5">
+    <div class="text-center mb-4">
+        <span class="badge bg-success-subtle text-success mb-3">Đơn hàng đã được ghi nhận</span>
+        <h1 class="display-6 fw-bold">Cảm ơn bạn đã đặt hàng!</h1>
+        <p class="text-muted mb-0">Mã đơn hàng: <strong>#@Model.OrderId</strong> - Người nhận: <strong>@Model.CustomerName</strong></p>
+    </div>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="summary-card p-3 h-100">
+                <div class="small text-muted mb-1">Ngày đặt</div>
+                <div class="fw-semibold">@Model.OrderDate.ToString("dd/MM/yyyy HH:mm")</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="summary-card p-3 h-100">
+                <div class="small text-muted mb-1">Thanh toán</div>
+                <div class="fw-semibold">@(Model.PaymentMethod == PaymentMethod.CashOnDelivery ? "COD" : "Chuyển khoản")</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="summary-card p-3 h-100">
+                <div class="small text-muted mb-1">Tổng tiền</div>
+                <div class="fw-semibold text-primary">@Model.TotalAmount.ToString("N0") đ</div>
+            </div>
+        </div>
+    </div>
+
+    @if (Model.PaymentMethod == PaymentMethod.BankTransfer)
+    {
+        <div class="payment-box p-4 mb-4">
+            <h2 class="h5">Hướng dẫn chuyển khoản</h2>
+            <p class="mb-2">Trạng thái hiện tại: <strong>Chưa thanh toán</strong>. Bạn có thể đối soát bằng thông tin sau:</p>
+            <ul class="mb-0">
+                <li>Ngân hàng: Vietcombank (demo)</li>
+                <li>Số tài khoản: 123456789</li>
+                <li>Chủ tài khoản: MINI SHOP DEMO</li>
+                <li>Nội dung chuyển khoản: <strong>@transferCode</strong></li>
+            </ul>
+        </div>
+    }
+
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <div class="summary-card p-4">
+                <h2 class="h5 mb-3">Chi tiết sản phẩm</h2>
+                <ul class="list-clean">
+                    @foreach (var detail in Model.OrderDetails)
+                    {
+                        <li class="py-3 d-flex justify-content-between gap-3">
+                            <div>
+                                <div class="fw-semibold">@detail.Product.Name</div>
+                                <div class="small text-muted">@detail.Quantity x @detail.Price.ToString("N0") đ</div>
+                            </div>
+                            <strong>@((detail.Quantity * detail.Price).ToString("N0")) đ</strong>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="summary-card p-4 h-100">
+                <h2 class="h5 mb-3">Bước tiếp theo</h2>
+                <p class="text-muted">Đơn hàng đã được lưu vào hệ thống. Bạn có thể tiếp tục mua sắm hoặc đăng nhập để quản lý thông tin cá nhân.</p>
+                <div class="d-grid gap-2">
+                    <a class="btn btn-primary" asp-controller="Store" asp-action="Index">Tiếp tục mua hàng</a>
+                    <a class="btn btn-outline-secondary" asp-area="Identity" asp-page="/Account/Login">Đăng nhập</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

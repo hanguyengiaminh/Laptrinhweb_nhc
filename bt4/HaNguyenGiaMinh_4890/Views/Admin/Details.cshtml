@@ -1,0 +1,63 @@
+﻿@model HaNguyenGiaMinh_4890.Models.PhanAnh
+@using HaNguyenGiaMinh_4890.Models
+@{
+    ViewData["Title"] = "Chi tiết (Admin)";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="vn-card lib-animate">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div class="d-flex align-items-center gap-2">
+            <span style="font-size:1.3rem">🔍</span>
+            <span class="vn-label mb-0" style="font-family:'Playfair Display',serif; font-size:1.15rem;">
+                #@Model.Id — @Model.TieuDe
+            </span>
+        </div>
+        @if (Model.TrangThai == TrangThaiPhanAnh.ChuaXuLy)
+        {
+            <span class="vn-chip red"><i class="fas fa-clock me-1"></i>Chưa xử lý</span>
+        }
+        else
+        {
+            <span class="vn-chip green"><i class="fas fa-check me-1"></i>Đã xử lý</span>
+        }
+    </div>
+
+    <!-- Detail Fields -->
+    <div class="lib-detail-grid">
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="far fa-clock me-1"></i> Thời gian</div>
+            <div class="lib-detail-field__value">@Model.ThoiGian.ToString("dd/MM/yyyy HH:mm")</div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-align-left me-1"></i> Nội dung</div>
+            <div class="lib-detail-field__value">@Model.NoiDung</div>
+        </div>
+
+        <div class="lib-detail-field">
+            <div class="lib-detail-field__label"><i class="fas fa-clipboard-check me-1"></i> Kết quả</div>
+            @if (string.IsNullOrWhiteSpace(Model.KetQua))
+            {
+                <div class="vn-help"><i class="fas fa-info-circle me-1"></i>Chưa có kết quả.</div>
+            }
+            else
+            {
+                <pre class="mb-0">@Model.KetQua</pre>
+            }
+        </div>
+    </div>
+
+    <div class="d-flex gap-2 mt-4">
+        <a class="vn-linkbtn" href="/admin">
+            <i class="fas fa-arrow-left"></i> Quay lại danh sách
+        </a>
+        @if (Model.TrangThai == TrangThaiPhanAnh.ChuaXuLy)
+        {
+            <a class="vn-linkbtn accent" href="/admin/update?id=@Model.Id">
+                <i class="fas fa-pen-to-square"></i> Xử lý
+            </a>
+        }
+    </div>
+</div>

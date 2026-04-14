@@ -1,0 +1,796 @@
+﻿/* =============================================
+   THƯ VIỆN THEME — Xanh đậm + Cam ấm
+   Inspired by: classic library, leather books, old paper
+   ============================================= */
+
+/* ---------- CSS CUSTOM PROPERTIES ---------- */
+:root {
+    /* Blues — bìa sách, kệ gỗ tối */
+    --lib-blue-dark:   #0e2a47;
+    --lib-blue:        #1a3a5c;
+    --lib-blue-mid:    #245580;
+    --lib-blue-light:  #2d6a9f;
+    --lib-blue-pale:   #e8f0f8;
+
+    /* Oranges — ánh đèn ấm, gáy sách */
+    --lib-orange-dark: #b8651e;
+    --lib-orange:      #d4792a;
+    --lib-orange-mid:  #e8944a;
+    --lib-orange-light:#f5a623;
+    --lib-orange-pale: #fce8d0;
+
+    /* Neutrals — giấy cũ */
+    --lib-paper:       #faf4e8;
+    --lib-paper-light: #fdf9f0;
+    --lib-parchment:   #f5efe0;
+    --lib-ink:         #2c1810;
+    --lib-ink-light:   #5a4030;
+    --lib-border:      #c9b99a;
+    --lib-gold:        #c8a84e;
+
+    /* Shadows */
+    --shadow-sm:  0 1px 3px rgba(14,42,71,0.08);
+    --shadow-md:  0 3px 12px rgba(14,42,71,0.12);
+    --shadow-lg:  0 8px 28px rgba(14,42,71,0.16);
+
+    /* Transitions */
+    --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- RESET / BASE ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lora', 'Georgia', serif;
+    background: var(--lib-parchment);
+    color: var(--lib-ink);
+    line-height: 1.6;
+    /* subtle paper texture via gradient */
+    background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(200,168,78,0.04) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(26,58,92,0.03) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 80%, rgba(212,121,42,0.03) 0%, transparent 50%);
+    background-attachment: fixed;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 18px;
+}
+
+/* ---------- SCROLLBAR (webkit) ---------- */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--lib-paper);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--lib-blue-mid);
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--lib-orange);
+}
+
+/* =============================================
+   HEADER — Bìa sách leather
+   ============================================= */
+.site-header {
+    background: linear-gradient(135deg, var(--lib-blue-dark) 0%, var(--lib-blue) 60%, var(--lib-blue-mid) 100%);
+    border-bottom: 4px solid var(--lib-orange);
+    position: relative;
+    overflow: hidden;
+}
+
+/* decorative top gold line */
+.site-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg,
+        transparent 0%, var(--lib-gold) 15%,
+        var(--lib-orange-light) 50%,
+        var(--lib-gold) 85%, transparent 100%);
+}
+
+/* decorative bookshelf pattern */
+.site-header::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: repeating-linear-gradient(90deg,
+        var(--lib-gold) 0px, var(--lib-gold) 40px,
+        transparent 40px, transparent 50px);
+    opacity: 0.3;
+}
+
+.header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 16px 18px;
+    display: grid;
+    grid-template-columns: 120px 520px 1fr;
+    gap: 16px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Logo — khung ảnh leather */
+.logo-box {
+    position: relative;
+}
+
+.logo-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 3px solid var(--lib-gold);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3), inset 0 0 20px rgba(200,168,78,0.1);
+    background: var(--lib-paper);
+    padding: 4px;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.logo-img:hover {
+    transform: scale(1.05) rotate(-2deg);
+    box-shadow: 0 4px 16px rgba(200,168,78,0.4);
+}
+
+/* Brand text */
+.brand-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--lib-orange-light);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+/* decorative underline */
+.brand-title::after {
+    content: "";
+    display: block;
+    margin-top: 6px;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--lib-orange), transparent);
+    border-radius: 1px;
+}
+
+.brand-sub {
+    margin-top: 8px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+/* Banner */
+.banner-box {
+    justify-self: end;
+}
+
+.banner-img {
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
+    background: rgba(255,255,255,0.05);
+    border-radius: 6px;
+    border: 2px solid rgba(200,168,78,0.3);
+    display: block;
+    transition: opacity 0.3s var(--ease);
+}
+
+.banner-img:hover {
+    opacity: 0.9;
+}
+
+/* =============================================
+   NAVIGATION — Thanh cam gradient
+   ============================================= */
+.top-nav {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 18px;
+    display: flex;
+    gap: 0;
+    background: linear-gradient(180deg, var(--lib-orange) 0%, var(--lib-orange-dark) 100%);
+    border-top: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 2px 8px rgba(14,42,71,0.15);
+    position: relative;
+}
+
+/* decorative bottom border */
+.top-nav::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 18px;
+    right: 18px;
+    height: 1px;
+    background: rgba(200,168,78,0.4);
+}
+
+.nav-item {
+    display: inline-block;
+    padding: 13px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    border-right: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s var(--ease);
+    position: relative;
+}
+
+.nav-item::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: var(--lib-paper);
+    transition: all 0.3s var(--ease);
+    transform: translateX(-50%);
+    border-radius: 2px 2px 0 0;
+}
+
+.nav-item:hover {
+    background: rgba(255,255,255,0.15);
+    color: var(--lib-paper);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.nav-item:hover::before {
+    width: 70%;
+}
+
+/* =============================================
+   PAGE AREA
+   ============================================= */
+.page {
+    padding: 24px 0 40px;
+    min-height: calc(100vh - 300px);
+}
+
+/* =============================================
+   CARDS — Trang sách cổ
+   ============================================= */
+.card {
+    background: var(--lib-paper);
+    border: 2px solid var(--lib-border);
+    border-radius: 6px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    position: relative;
+}
+
+/* decorative corner bookmarks */
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, transparent 50%, var(--lib-orange-pale) 50%);
+    border-bottom-left-radius: 4px;
+    z-index: 1;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--lib-blue) 0%, var(--lib-blue-dark) 100%);
+    padding: 14px 18px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: var(--lib-orange-light);
+    border-bottom: 3px solid var(--lib-orange);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+/* small book icon */
+.card-header::before {
+    content: "📖";
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.card-body {
+    padding: 20px 18px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.card-body h2,
+.card-body h3 {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    color: var(--lib-blue);
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.card-body h2::after,
+.card-body h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--lib-orange);
+    border-radius: 1px;
+}
+
+.card-body p {
+    color: var(--lib-ink-light);
+}
+
+.card-body ul {
+    padding-left: 20px;
+}
+
+.card-body ul li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 6px;
+}
+
+.card-body ul li::marker {
+    color: var(--lib-orange);
+    font-size: 1.2em;
+}
+
+/* =============================================
+   FORM
+   ============================================= */
+.form-row {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: var(--lib-blue);
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid var(--lib-border);
+    border-radius: 4px;
+    font-family: 'Lora', 'Georgia', serif;
+    font-size: 14px;
+    background: var(--lib-paper-light);
+    color: var(--lib-ink);
+    transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--lib-blue-mid);
+    box-shadow: 0 0 0 3px rgba(36,85,128,0.15);
+    background: #fff;
+}
+
+input::placeholder {
+    color: var(--lib-border);
+    font-style: italic;
+}
+
+/* =============================================
+   BUTTONS — Cam leather
+   ============================================= */
+.btn {
+    display: inline-block;
+    background: linear-gradient(180deg, var(--lib-orange-mid) 0%, var(--lib-orange) 100%);
+    color: #fff;
+    border: 2px solid var(--lib-orange-dark);
+    padding: 11px 22px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    text-shadow: 0 1px 1px rgba(0,0,0,0.15);
+    box-shadow: 0 2px 4px rgba(184,101,30,0.2);
+    transition: all 0.3s var(--ease);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    transition: left 0.5s var(--ease);
+}
+
+.btn:hover {
+    background: linear-gradient(180deg, var(--lib-orange-light) 0%, var(--lib-orange-mid) 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(184,101,30,0.3);
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 3px rgba(184,101,30,0.2);
+}
+
+/* =============================================
+   TABLE — Bảng kiểu sổ tay
+   ============================================= */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 14px;
+    border: 2px solid var(--lib-border);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.table th,
+.table td {
+    border-bottom: 1px solid var(--lib-border);
+    border-right: 1px solid rgba(201,185,154,0.5);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.table th {
+    background: linear-gradient(135deg, var(--lib-blue) 0%, var(--lib-blue-dark) 100%);
+    color: var(--lib-orange-light);
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 1px 1px rgba(0,0,0,0.2);
+}
+
+.table td {
+    background: var(--lib-paper-light);
+}
+
+.table tbody tr:nth-child(even) td {
+    background: var(--lib-paper);
+}
+
+.table tbody tr {
+    transition: background 0.2s var(--ease);
+}
+
+.table tbody tr:hover td {
+    background: var(--lib-orange-pale);
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =============================================
+   FOOTER — Chân trang xanh đậm
+   ============================================= */
+.footer {
+    background: linear-gradient(135deg, var(--lib-blue-dark) 0%, var(--lib-blue) 100%);
+    border-top: 3px solid var(--lib-orange);
+    padding: 16px 0;
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+/* decorative top line */
+.footer::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+        transparent 0%, var(--lib-gold) 20%,
+        var(--lib-orange-light) 50%,
+        var(--lib-gold) 80%, transparent 100%);
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* =============================================
+   SIGNBOARD MENU — Biển chỉ dẫn thư viện
+   ============================================= */
+.sign-menu {
+    margin-top: 18px;
+    max-width: 760px;
+}
+
+.sign-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    margin: 14px 0;
+    background: linear-gradient(135deg, var(--lib-blue) 0%, var(--lib-blue-dark) 100%);
+    border: 2px solid var(--lib-blue-mid);
+    border-left: 5px solid var(--lib-orange);
+    border-radius: 4px;
+    text-decoration: none;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s var(--ease);
+    overflow: hidden;
+}
+
+/* subtle shimmer */
+.sign-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(200,168,78,0.08), transparent);
+    transition: left 0.6s var(--ease);
+}
+
+.sign-item:hover::before {
+    left: 120%;
+}
+
+.sign-item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 22px;
+    right: 22px;
+    height: 1px;
+    background: rgba(200,168,78,0.2);
+}
+
+.sign-item:hover {
+    transform: translateX(6px);
+    border-left-color: var(--lib-orange-light);
+    box-shadow: var(--shadow-lg), 0 0 30px rgba(212,121,42,0.1);
+}
+
+.sign-text {
+    color: var(--lib-orange-light);
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 17px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    transition: color 0.3s var(--ease);
+}
+
+.sign-item:hover .sign-text {
+    color: #fff;
+}
+
+/* Arrows */
+.sign-arrow {
+    width: 56px;
+    height: 34px;
+    position: relative;
+    flex: 0 0 auto;
+    opacity: 0.9;
+    transition: transform 0.3s var(--ease), opacity 0.3s var(--ease);
+}
+
+.sign-item:hover .sign-arrow {
+    transform: translateX(4px);
+    opacity: 1;
+}
+
+.sign-item:hover .sign-arrow.up {
+    transform: translateY(-3px);
+}
+
+/* right arrow */
+.sign-arrow.right::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 4px;
+    background: var(--lib-orange-light);
+    border-radius: 2px;
+}
+
+.sign-arrow.right::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-left: 12px solid var(--lib-orange-light);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+
+/* up arrow */
+.sign-arrow.up::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 8px;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 20px;
+    background: var(--lib-orange-light);
+    border-radius: 2px;
+}
+
+.sign-arrow.up::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    border-bottom: 12px solid var(--lib-orange-light);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+}
+
+/* =============================================
+   SELECTION / LINKS
+   ============================================= */
+::selection {
+    background: var(--lib-orange-pale);
+    color: var(--lib-blue-dark);
+}
+
+a {
+    color: var(--lib-blue-mid);
+    transition: color 0.2s var(--ease);
+}
+
+a:hover {
+    color: var(--lib-orange);
+}
+
+/* =============================================
+   ANIMATIONS
+   ============================================= */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp 0.5s var(--ease) both;
+}
+
+.sign-item:nth-child(1) { animation: fadeInUp 0.4s var(--ease) 0.1s both; }
+.sign-item:nth-child(2) { animation: fadeInUp 0.4s var(--ease) 0.2s both; }
+.sign-item:nth-child(3) { animation: fadeInUp 0.4s var(--ease) 0.3s both; }
+.sign-item:nth-child(4) { animation: fadeInUp 0.4s var(--ease) 0.4s both; }
+.sign-item:nth-child(5) { animation: fadeInUp 0.4s var(--ease) 0.5s both; }
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 1100px) {
+    .header-inner {
+        grid-template-columns: 90px 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .banner-box {
+        grid-column: 1 / -1;
+        justify-self: stretch;
+    }
+
+    .banner-img {
+        height: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-title {
+        font-size: 22px;
+    }
+
+    .brand-sub {
+        font-size: 12px;
+    }
+
+    .top-nav {
+        flex-wrap: wrap;
+    }
+
+    .nav-item {
+        padding: 10px 14px;
+        font-size: 12px;
+        flex: 1;
+        text-align: center;
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+}
+
+@media (max-width: 600px) {
+    .header-inner {
+        grid-template-columns: 70px 1fr;
+        padding: 10px;
+    }
+
+    .logo-img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .brand-title {
+        font-size: 18px;
+    }
+
+    .sign-text {
+        font-size: 14px;
+    }
+
+    .sign-arrow {
+        width: 42px;
+    }
+
+    .card-body {
+        padding: 14px 12px;
+    }
+}

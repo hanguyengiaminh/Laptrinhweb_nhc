@@ -1,0 +1,175 @@
+﻿@model HaNguyenGiaMinh_4890.ViewModels.PhanAnhCreateVm
+@{
+    ViewData["Title"] = "Gửi phản ánh sự việc";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Hero Section -->
+<div class="lib-hero lib-animate">
+    <div class="lib-hero__badge">
+        <i class="fas fa-book-open"></i> Thư viện phản ánh
+    </div>
+    <h2 class="lib-hero__title">Gửi phản ánh sự việc</h2>
+    <p class="lib-hero__desc">
+        Hãy cung cấp thông tin chi tiết để chúng tôi tiếp nhận và xử lý phản ánh của bạn một cách nhanh chóng và hiệu quả nhất.
+    </p>
+</div>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <div class="vn-row">
+
+        <!-- Mã phản ánh -->
+        <div class="vn-card lib-animate lib-animate-delay-1">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="vn-label mb-0"><i class="fas fa-hashtag me-2" style="color:var(--lib-accent)"></i>Mã phản ánh</div>
+                <span class="vn-chip gray">#@Model.Id</span>
+            </div>
+            <div class="vn-help mt-1">Mã tự động tăng khi gửi.</div>
+        </div>
+
+        <!-- Tiêu đề -->
+        <div class="vn-card lib-animate lib-animate-delay-2">
+            <div class="vn-label vn-required"><i class="fas fa-heading me-2" style="color:var(--lib-accent)"></i>Tiêu đề</div>
+            <input asp-for="TieuDe" class="form-control vn-control" placeholder="Ví dụ: Vi phạm giao thông..." required />
+            <span class="text-danger small">@Html.ValidationMessageFor(m => m.TieuDe)</span>
+        </div>
+
+        <!-- Thời gian -->
+        <div class="vn-card lib-animate lib-animate-delay-2">
+            <div class="vn-label vn-required"><i class="far fa-clock me-2" style="color:var(--lib-accent)"></i>Thời gian xảy ra vụ việc</div>
+            <input type="datetime-local"
+                   name="ThoiGian"
+                   class="form-control vn-control"
+                   value="@Model.ThoiGian.ToString("yyyy-MM-ddTHH:mm")"
+                   required />
+        </div>
+
+        <!-- Nội dung -->
+        <div class="vn-card lib-animate lib-animate-delay-3">
+            <div class="vn-label vn-required"><i class="fas fa-align-left me-2" style="color:var(--lib-accent)"></i>Nội dung</div>
+            <textarea asp-for="NoiDung" class="form-control vn-control" rows="4"
+                      placeholder="Nhập mô tả chi tiết vụ việc..." required></textarea>
+
+            <div class="d-flex justify-content-between mt-2">
+                <div class="vn-help">Theo yêu cầu: 3 dòng</div>
+                <div class="vn-help" id="counter">0/100</div>
+            </div>
+
+            <span class="text-danger small">@Html.ValidationMessageFor(m => m.NoiDung)</span>
+        </div>
+
+        <!-- Tệp đính kèm -->
+        <div class="vn-card lib-animate lib-animate-delay-3">
+            <div class="vn-label vn-required"><i class="fas fa-paperclip me-2" style="color:var(--lib-accent)"></i>Tệp đính kèm</div>
+            <div class="vn-help mb-3">Cho phép tải tối đa 3 ảnh và 1 video ≤ 30MB.</div>
+
+            <!-- GỬI ẢNH -->
+            <div class="lib-form-divider"><i class="far fa-image"></i> Gửi ảnh (tối đa 3)</div>
+            <input asp-for="HinhAnh" type="file"
+                   class="form-control vn-control mb-2"
+                   accept="image/*" multiple id="imgFiles" />
+            <span class="text-danger small">@Html.ValidationMessageFor(m => m.HinhAnh)</span>
+
+            <div class="vn-preview mb-3" id="imgPreview">
+                <div class="vn-thumb">+</div>
+                <div class="vn-thumb">+</div>
+                <div class="vn-thumb">+</div>
+            </div>
+
+            <!-- GỬI VIDEO -->
+            <div class="lib-form-divider"><i class="fas fa-video"></i> Gửi video (≤ 30MB)</div>
+            <input asp-for="Video" type="file"
+                   class="form-control vn-control"
+                   accept="video/*" id="videoFile" />
+            <span class="text-danger small">@Html.ValidationMessageFor(m => m.Video)</span>
+
+            <div class="vn-help mt-2" id="videoName" style="display:none;"></div>
+        </div>
+
+        <div class="vn-submitbar">
+            <button type="submit" class="vn-btn">
+                <i class="fas fa-paper-plane me-2"></i>Gửi phản ánh
+            </button>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        (() => {
+          // Counter nội dung 0/100
+          const ta = document.querySelector('textarea[name="NoiDung"]');
+          const counter = document.getElementById('counter');
+          const max = 100;
+          if (ta && counter) {
+            ta.setAttribute("maxlength", max);
+            const update = () => counter.textContent = `${ta.value.length}/${max}`;
+            ta.addEventListener('input', update);
+            update();
+          }
+
+          // Preview ảnh tối đa 3
+          const imgInput = document.getElementById('imgFiles');
+          const preview = document.getElementById('imgPreview');
+
+          function resetPreview() {
+            if (!preview) return;
+            preview.innerHTML = `
+              <div class="vn-thumb">+</div>
+              <div class="vn-thumb">+</div>
+              <div class="vn-thumb">+</div>`;
+          }
+
+          imgInput?.addEventListener('change', () => {
+            const files = Array.from(imgInput.files || []);
+            if (files.length > 3) {
+              alert("Chỉ được chọn tối đa 3 hình ảnh.");
+              imgInput.value = "";
+              resetPreview();
+              return;
+            }
+
+            if (!preview) return;
+            preview.innerHTML = "";
+            for (let i = 0; i < 3; i++) {
+              const box = document.createElement('div');
+              box.className = 'vn-thumb';
+
+              if (files[i]) {
+                const url = URL.createObjectURL(files[i]);
+                box.innerHTML = `<img src="${url}" alt="preview"/>`;
+              } else {
+                box.textContent = "+";
+              }
+              preview.appendChild(box);
+            }
+          });
+
+          // Video max 30MB + hiển thị tên video đã chọn
+          const video = document.getElementById('videoFile');
+          const videoName = document.getElementById('videoName');
+
+          video?.addEventListener('change', () => {
+            const f = video.files?.[0];
+
+            if (!f) {
+              if (videoName) videoName.style.display = "none";
+              return;
+            }
+
+            const maxBytes = 30 * 1024 * 1024;
+            if (f.size > maxBytes) {
+              alert("Video vượt quá 30MB.");
+              video.value = "";
+              if (videoName) videoName.style.display = "none";
+              return;
+            }
+
+            if (videoName) {
+              videoName.textContent = `Đã chọn video: ${f.name}`;
+              videoName.style.display = "block";
+            }
+          });
+        })();
+    </script>
+}
